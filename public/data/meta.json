@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-18T10:39:54.456Z",
-  "mode": "rollup",
+  "generated_at": "2026-11-23T15:40:32.309Z",
+  "mode": "refresh",
   "universe": {
-    "mainboard": 362,
-    "sme": 444,
+    "mainboard": 366,
+    "sme": 463,
     "years": [
       2023,
       2024,
@@ -12,18 +12,28 @@
     ]
   },
   "counts": {
-    "ipos": 806,
-    "ipos_detailed": 803,
-    "prospects": 789,
-    "qualifying": 555,
+    "ipos": 829,
+    "ipos_detailed": 829,
+    "prospects": 802,
+    "qualifying": 547,
     "thresholds": {
-      "25": 789,
-      "50": 696,
+      "25": 802,
+      "50": 724,
       "100": 598,
-      "150": 555,
-      "250": 459,
-      "500": 308
+      "150": 547,
+      "250": 449,
+      "500": 316
     }
+  },
+  "enrich_cursor": {
+    "offset": 300,
+    "total": 821,
+    "updated": "2026-11-23T15:11:30.270Z"
+  },
+  "live_mcap": {
+    "screener": 216,
+    "munshot": 197,
+    "offer": 545
   },
   "data_sources": [
     {
@@ -41,22 +51,23 @@
     {
       "name": "Munshot API",
       "url": "https://fastapi.muns.io/stock-data",
-      "status": "blocked",
+      "status": "real",
       "note": "Live price & market cap (bare NSE symbol)"
     }
   ],
   "seeding": {
-    "mode": "rollup",
+    "mode": "refresh",
     "real": [
-      "Chittorgarh promoter/OFS disclosures (803 detail pages)",
-      "Screener.in promoter% / pledge / market cap (36 companies)"
+      "Chittorgarh promoter/OFS disclosures (829 detail pages)",
+      "Screener.in promoter% / pledge / market cap (216 companies)",
+      "Munshot live price / market cap (197 tickers)"
     ],
     "blocked": [],
     "notes": [
-      "803/806 IPOs deep-scraped for promoter/OFS; 3 list-level only (the backfill Action finishes the rest).",
-      "803 IPOs have a market cap (munshot-live / screener / at-offer — see each record's data_flags).",
+      "829/829 IPOs deep-scraped for promoter/OFS; 0 list-level only (the backfill Action finishes the rest).",
+      "827 IPOs have a market cap (munshot-live / screener / at-offer — see each record's data_flags).",
       "prospects.json keeps everyone ≥ ₹25 Cr; the UI threshold slider filters live."
     ]
   },
-  "took_seconds": 0
+  "took_seconds": 1927
 }

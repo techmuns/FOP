@@ -46,7 +46,7 @@
         "exchange": "NSE",
         "listing_date": "2026-03-30",
         "sector": "Consulting Services",
-        "holding_value_cr": 10438.68,
+        "holding_value_cr": 11163.93,
         "ofs_cash_cr": 1842.12
       },
       {
@@ -56,13 +56,13 @@
         "exchange": "NSE",
         "listing_date": "2026-01-19",
         "sector": "Coal",
-        "holding_value_cr": 9639.99,
+        "holding_value_cr": 12590.67,
         "ofs_cash_cr": 1071.11
       }
     ],
-    "est_wealth_cr": 113001.64,
+    "est_wealth_cr": 116677.57,
     "ofs_cash_cr": 11914.2,
-    "holding_value_cr": 101087.44,
+    "holding_value_cr": 104763.37,
     "city": "Burla",
     "state": "Odisha",
     "sectors": [
@@ -138,13 +138,13 @@
         "exchange": "NSE",
         "listing_date": "2025-07-02",
         "sector": "Non Banking Financial Company (NBFC)",
-        "holding_value_cr": 45443.82,
+        "holding_value_cr": 34858.4,
         "ofs_cash_cr": 10000
       }
     ],
-    "est_wealth_cr": 55443.82,
+    "est_wealth_cr": 44858.4,
     "ofs_cash_cr": 10000,
-    "holding_value_cr": 45443.82,
+    "holding_value_cr": 34858.4,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -165,13 +165,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-19",
         "sector": "Computers - Software & Consulting",
-        "holding_value_cr": 32139.51,
+        "holding_value_cr": 21857,
         "ofs_cash_cr": 8751.96
       }
     ],
-    "est_wealth_cr": 40891.47,
+    "est_wealth_cr": 30608.96,
     "ofs_cash_cr": 8751.96,
-    "holding_value_cr": 32139.51,
+    "holding_value_cr": 21857,
     "city": "TTC Industrial Area",
     "state": "Maharashtra",
     "sectors": [
@@ -246,7 +246,7 @@
         "exchange": "NSE",
         "listing_date": "2026-09-17",
         "sector": "Other Financial Services",
-        "holding_value_cr": 3315.29,
+        "holding_value_cr": 3050.18,
         "ofs_cash_cr": 152.39
       },
       {
@@ -260,9 +260,9 @@
         "ofs_cash_cr": 5711.39
       }
     ],
-    "est_wealth_cr": 112063.3,
+    "est_wealth_cr": 111798.19,
     "ofs_cash_cr": 5863.78,
-    "holding_value_cr": 106199.52,
+    "holding_value_cr": 105934.41,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -284,13 +284,13 @@
         "exchange": "NSE",
         "listing_date": "2024-11-04",
         "sector": "Civil Construction",
-        "holding_value_cr": 8542.03,
+        "holding_value_cr": 4063.44,
         "ofs_cash_cr": 4180
       }
     ],
-    "est_wealth_cr": 12722.03,
+    "est_wealth_cr": 8243.44,
     "ofs_cash_cr": 4180,
-    "holding_value_cr": 8542.03,
+    "holding_value_cr": 4063.44,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -365,13 +365,13 @@
         "exchange": "NSE",
         "listing_date": "2024-09-16",
         "sector": "Housing Finance Company",
-        "holding_value_cr": 51738.61,
+        "holding_value_cr": 58001.03,
         "ofs_cash_cr": 3000
       }
     ],
-    "est_wealth_cr": 54738.61,
+    "est_wealth_cr": 61001.03,
     "ofs_cash_cr": 3000,
-    "holding_value_cr": 51738.61,
+    "holding_value_cr": 58001.03,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -446,13 +446,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-23",
         "sector": "Industrial Products",
-        "holding_value_cr": 8482.75,
+        "holding_value_cr": 11914.21,
         "ofs_cash_cr": 2533.81
       }
     ],
-    "est_wealth_cr": 11016.56,
+    "est_wealth_cr": 14448.02,
     "ofs_cash_cr": 2533.81,
-    "holding_value_cr": 8482.75,
+    "holding_value_cr": 11914.21,
     "city": "SIDCO Industrial Estate",
     "state": "Tamil Nadu",
     "sectors": [
@@ -527,7 +527,7 @@
         "exchange": "NSE",
         "listing_date": "2025-10-17",
         "sector": "Life Insurance",
-        "holding_value_cr": 6243.4,
+        "holding_value_cr": 7302.5,
         "ofs_cash_cr": 1460.15
       },
       {
@@ -537,13 +537,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-16",
         "sector": "Asset Management Company",
-        "holding_value_cr": 1989.19,
+        "holding_value_cr": 1709.14,
         "ofs_cash_cr": 689.59
       }
     ],
-    "est_wealth_cr": 10382.33,
+    "est_wealth_cr": 11161.38,
     "ofs_cash_cr": 2149.74,
-    "holding_value_cr": 8232.59,
+    "holding_value_cr": 9011.64,
     "city": "Ambadeep Building",
     "state": "New Delhi",
     "sectors": [
@@ -619,13 +619,13 @@
         "exchange": "NSE",
         "listing_date": "2024-05-15",
         "sector": "Housing Finance Company",
-        "holding_value_cr": 10274.92,
+        "holding_value_cr": 11754.15,
         "ofs_cash_cr": 2000
       }
     ],
-    "est_wealth_cr": 12274.92,
+    "est_wealth_cr": 13754.15,
     "ofs_cash_cr": 2000,
-    "holding_value_cr": 10274.92,
+    "holding_value_cr": 11754.15,
     "city": "Sampangi Rama Nagar",
     "state": "Karnataka",
     "sectors": [
@@ -700,13 +700,13 @@
         "exchange": "NSE",
         "listing_date": "2024-05-23",
         "sector": "General Insurance",
-        "holding_value_cr": 18356.66,
+        "holding_value_cr": 15987.07,
         "ofs_cash_cr": 1489.35
       }
     ],
-    "est_wealth_cr": 19846.01,
+    "est_wealth_cr": 17476.42,
     "ofs_cash_cr": 1489.35,
-    "holding_value_cr": 18356.66,
+    "holding_value_cr": 15987.07,
     "city": "Narveer Tanaji Wadi",
     "state": "Maharashtra",
     "sectors": [
@@ -727,13 +727,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-17",
         "sector": "Auto Components & Equipments",
-        "holding_value_cr": 7373.85,
+        "holding_value_cr": 13379.94,
         "ofs_cash_cr": 1395.23
       }
     ],
-    "est_wealth_cr": 8769.08,
+    "est_wealth_cr": 14775.17,
     "ofs_cash_cr": 1395.23,
-    "holding_value_cr": 7373.85,
+    "holding_value_cr": 13379.94,
     "city": "Nanekarwadi",
     "state": "Maharashtra",
     "sectors": [
@@ -754,13 +754,13 @@
         "exchange": "NSE",
         "listing_date": "2024-12-30",
         "sector": "Auto Components & Equipments",
-        "holding_value_cr": 2752.42,
+        "holding_value_cr": 1839.89,
         "ofs_cash_cr": 1250
       }
     ],
-    "est_wealth_cr": 4002.42,
+    "est_wealth_cr": 3089.89,
     "ofs_cash_cr": 1250,
-    "holding_value_cr": 2752.42,
+    "holding_value_cr": 1839.89,
     "city": "Ranjangaon",
     "state": "Maharashtra",
     "sectors": [
@@ -781,13 +781,13 @@
         "exchange": "NSE",
         "listing_date": "2026-11-02",
         "sector": "Asset Management Company",
-        "holding_value_cr": 10469.06,
+        "holding_value_cr": 9882.31,
         "ofs_cash_cr": 1200
       }
     ],
-    "est_wealth_cr": 11669.06,
+    "est_wealth_cr": 11082.31,
     "ofs_cash_cr": 1200,
-    "holding_value_cr": 10469.06,
+    "holding_value_cr": 9882.31,
     "city": "Mumbai City",
     "state": "Maharashtra",
     "sectors": [
@@ -970,13 +970,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-20",
         "sector": "Stationary",
-        "holding_value_cr": 1198.09,
+        "holding_value_cr": 2732.24,
         "ofs_cash_cr": 800
       }
     ],
-    "est_wealth_cr": 1998.09,
+    "est_wealth_cr": 3532.24,
     "ofs_cash_cr": 800,
-    "holding_value_cr": 1198.09,
+    "holding_value_cr": 2732.24,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -1024,13 +1024,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-06",
         "sector": "Houseware",
-        "holding_value_cr": 3578.42,
+        "holding_value_cr": 2078.76,
         "ofs_cash_cr": 736.4
       }
     ],
-    "est_wealth_cr": 4314.82,
+    "est_wealth_cr": 2815.16,
     "ofs_cash_cr": 736.4,
-    "holding_value_cr": 3578.42,
+    "holding_value_cr": 2078.76,
     "city": "Dabhel",
     "state": "Dadra and Nagar Haveli and Daman and Diu",
     "sectors": [
@@ -1051,13 +1051,13 @@
         "exchange": "NSE",
         "listing_date": "2025-07-09",
         "sector": "Internet & Catalogue Retail",
-        "holding_value_cr": 1713.54,
+        "holding_value_cr": 1042.68,
         "ofs_cash_cr": 723
       }
     ],
-    "est_wealth_cr": 2436.54,
+    "est_wealth_cr": 1765.68,
     "ofs_cash_cr": 723,
-    "holding_value_cr": 1713.54,
+    "holding_value_cr": 1042.68,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -1213,13 +1213,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-16",
         "sector": "Asset Management Company",
-        "holding_value_cr": 1989.19,
+        "holding_value_cr": 1709.14,
         "ofs_cash_cr": 636.54
       }
     ],
-    "est_wealth_cr": 2625.73,
+    "est_wealth_cr": 2345.68,
     "ofs_cash_cr": 636.54,
-    "holding_value_cr": 1989.19,
+    "holding_value_cr": 1709.14,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -1240,13 +1240,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-01",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 2580.82,
+        "holding_value_cr": 3260.12,
         "ofs_cash_cr": 635.47
       }
     ],
-    "est_wealth_cr": 3216.29,
+    "est_wealth_cr": 3895.59,
     "ofs_cash_cr": 635.47,
-    "holding_value_cr": 2580.82,
+    "holding_value_cr": 3260.12,
     "city": "Sanpada",
     "state": "Maharashtra",
     "sectors": [
@@ -1294,13 +1294,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-15",
         "sector": "Auto Components & Equipments",
-        "holding_value_cr": 2362.57,
+        "holding_value_cr": 4606.37,
         "ofs_cash_cr": 583.74
       }
     ],
-    "est_wealth_cr": 2946.31,
+    "est_wealth_cr": 5190.11,
     "ofs_cash_cr": 583.74,
-    "holding_value_cr": 2362.57,
+    "holding_value_cr": 4606.37,
     "city": "Naiwala",
     "state": "New Delhi",
     "sectors": [
@@ -1321,13 +1321,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-05",
         "sector": "Industrial Products",
-        "holding_value_cr": 1517.11,
+        "holding_value_cr": 8971.24,
         "ofs_cash_cr": 524
       }
     ],
-    "est_wealth_cr": 2041.11,
+    "est_wealth_cr": 9495.24,
     "ofs_cash_cr": 524,
-    "holding_value_cr": 1517.11,
+    "holding_value_cr": 8971.24,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -1402,13 +1402,13 @@
         "exchange": "NSE",
         "listing_date": "2024-11-13",
         "sector": "Power Generation",
-        "holding_value_cr": 14585.75,
+        "holding_value_cr": 20747.65,
         "ofs_cash_cr": 505
       }
     ],
-    "est_wealth_cr": 15090.75,
+    "est_wealth_cr": 21252.65,
     "ofs_cash_cr": 505,
-    "holding_value_cr": 14585.75,
+    "holding_value_cr": 20747.65,
     "city": null,
     "state": "Haryana",
     "sectors": [
@@ -1537,13 +1537,13 @@
         "exchange": "NSE",
         "listing_date": "2025-11-21",
         "sector": "Software Products",
-        "holding_value_cr": 2381.85,
+        "holding_value_cr": 1904.3,
         "ofs_cash_cr": 492.8
       }
     ],
-    "est_wealth_cr": 2874.65,
+    "est_wealth_cr": 2397.1,
     "ofs_cash_cr": 492.8,
-    "holding_value_cr": 2381.85,
+    "holding_value_cr": 1904.3,
     "city": null,
     "state": "Karnataka",
     "sectors": [
@@ -1618,13 +1618,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-21",
         "sector": "Industrial Products",
-        "holding_value_cr": 2137.75,
+        "holding_value_cr": 2179.45,
         "ofs_cash_cr": 468.85
       }
     ],
-    "est_wealth_cr": 2606.6,
+    "est_wealth_cr": 2648.3,
     "ofs_cash_cr": 468.85,
-    "holding_value_cr": 2137.75,
+    "holding_value_cr": 2179.45,
     "city": "Runwal R Square",
     "state": "Maharashtra",
     "sectors": [
@@ -1645,13 +1645,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-06",
         "sector": "Houseware",
-        "holding_value_cr": 3578.42,
+        "holding_value_cr": 2078.76,
         "ofs_cash_cr": 464.25
       }
     ],
-    "est_wealth_cr": 4042.67,
+    "est_wealth_cr": 2543.01,
     "ofs_cash_cr": 464.25,
-    "holding_value_cr": 3578.42,
+    "holding_value_cr": 2078.76,
     "city": "Dabhel",
     "state": "Dadra and Nagar Haveli and Daman and Diu",
     "sectors": [
@@ -1791,13 +1791,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-27",
         "sector": "Castings & Forgings",
-        "holding_value_cr": 6293.82,
+        "holding_value_cr": 13101.96,
         "ofs_cash_cr": 418.41
       }
     ],
-    "est_wealth_cr": 6712.23,
+    "est_wealth_cr": 13520.37,
     "ofs_cash_cr": 418.41,
-    "holding_value_cr": 6293.82,
+    "holding_value_cr": 13101.96,
     "city": "P.O.Jugiana",
     "state": "Punjab",
     "sectors": [
@@ -1845,13 +1845,13 @@
         "exchange": "NSE",
         "listing_date": "2026-09-23",
         "sector": "Auto Components & Equipments",
-        "holding_value_cr": 1704.38,
+        "holding_value_cr": 1657.25,
         "ofs_cash_cr": 395
       }
     ],
-    "est_wealth_cr": 2099.38,
+    "est_wealth_cr": 2052.25,
     "ofs_cash_cr": 395,
-    "holding_value_cr": 1704.38,
+    "holding_value_cr": 1657.25,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -1872,13 +1872,13 @@
         "exchange": "NSE",
         "listing_date": "2025-11-18",
         "sector": "Other Electrical Equipment",
-        "holding_value_cr": 6011.81,
+        "holding_value_cr": 7223.31,
         "ofs_cash_cr": 378.07
       }
     ],
-    "est_wealth_cr": 6389.88,
+    "est_wealth_cr": 7601.38,
     "ofs_cash_cr": 378.07,
-    "holding_value_cr": 6011.81,
+    "holding_value_cr": 7223.31,
     "city": "Bettahalasur Post",
     "state": "Karnataka",
     "sectors": [
@@ -1899,13 +1899,13 @@
         "exchange": "NSE",
         "listing_date": "2025-11-18",
         "sector": "Other Electrical Equipment",
-        "holding_value_cr": 6011.81,
+        "holding_value_cr": 7223.31,
         "ofs_cash_cr": 378.07
       }
     ],
-    "est_wealth_cr": 6389.88,
+    "est_wealth_cr": 7601.38,
     "ofs_cash_cr": 378.07,
-    "holding_value_cr": 6011.81,
+    "holding_value_cr": 7223.31,
     "city": "Bettahalasur Post",
     "state": "Karnataka",
     "sectors": [
@@ -1926,13 +1926,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-02",
         "sector": "Breweries & Distilleries",
-        "holding_value_cr": 3179.6,
+        "holding_value_cr": 8864.72,
         "ofs_cash_cr": 375
       }
     ],
-    "est_wealth_cr": 3554.6,
+    "est_wealth_cr": 9239.72,
     "ofs_cash_cr": 375,
-    "holding_value_cr": 3179.6,
+    "holding_value_cr": 8864.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -2007,13 +2007,13 @@
         "exchange": "NSE",
         "listing_date": "2025-07-21",
         "sector": "Biotechnology",
-        "holding_value_cr": 11899.29,
+        "holding_value_cr": 19257.22,
         "ofs_cash_cr": 350.08
       }
     ],
-    "est_wealth_cr": 12249.37,
+    "est_wealth_cr": 19607.3,
     "ofs_cash_cr": 350.08,
-    "holding_value_cr": 11899.29,
+    "holding_value_cr": 19257.22,
     "city": "Bommasandra Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -2034,13 +2034,13 @@
         "exchange": "NSE",
         "listing_date": "2025-07-21",
         "sector": "Biotechnology",
-        "holding_value_cr": 11899.29,
+        "holding_value_cr": 19257.22,
         "ofs_cash_cr": 350.08
       }
     ],
-    "est_wealth_cr": 12249.37,
+    "est_wealth_cr": 19607.3,
     "ofs_cash_cr": 350.08,
-    "holding_value_cr": 11899.29,
+    "holding_value_cr": 19257.22,
     "city": "Bommasandra Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -2142,13 +2142,13 @@
         "exchange": "NSE",
         "listing_date": "2024-09-04",
         "sector": "Road Transport",
-        "holding_value_cr": 678.86,
+        "holding_value_cr": 238.37,
         "ofs_cash_cr": 330.66
       }
     ],
-    "est_wealth_cr": 1009.52,
+    "est_wealth_cr": 569.03,
     "ofs_cash_cr": 330.66,
-    "holding_value_cr": 678.86,
+    "holding_value_cr": 238.37,
     "city": "Malviya Nagar",
     "state": "New Delhi",
     "sectors": [
@@ -2277,13 +2277,13 @@
         "exchange": "NSE",
         "listing_date": "2025-11-26",
         "sector": "IT Enabled Services",
-        "holding_value_cr": 816.04,
+        "holding_value_cr": 486.68,
         "ofs_cash_cr": 320
       }
     ],
-    "est_wealth_cr": 1136.04,
+    "est_wealth_cr": 806.68,
     "ofs_cash_cr": 320,
-    "holding_value_cr": 816.04,
+    "holding_value_cr": 486.68,
     "city": null,
     "state": "Karnataka",
     "sectors": [
@@ -2358,13 +2358,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-06",
         "sector": "Houseware",
-        "holding_value_cr": 3578.42,
+        "holding_value_cr": 2078.76,
         "ofs_cash_cr": 300.16
       }
     ],
-    "est_wealth_cr": 3878.58,
+    "est_wealth_cr": 2378.92,
     "ofs_cash_cr": 300.16,
-    "holding_value_cr": 3578.42,
+    "holding_value_cr": 2078.76,
     "city": "Dabhel",
     "state": "Dadra and Nagar Haveli and Daman and Diu",
     "sectors": [
@@ -2493,7 +2493,7 @@
         "exchange": "NSE",
         "listing_date": "2026-03-24",
         "sector": "Pesticides & Agrochemicals",
-        "holding_value_cr": 1067.62,
+        "holding_value_cr": 1351.38,
         "ofs_cash_cr": 200
       },
       {
@@ -2507,9 +2507,9 @@
         "ofs_cash_cr": 76.25
       }
     ],
-    "est_wealth_cr": 1925.1,
+    "est_wealth_cr": 2208.86,
     "ofs_cash_cr": 276.25,
-    "holding_value_cr": 1648.85,
+    "holding_value_cr": 1932.61,
     "city": "Kalol",
     "state": "Gujarat",
     "sectors": [
@@ -2558,13 +2558,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-17",
         "sector": "Auto Components & Equipments",
-        "holding_value_cr": 7373.85,
+        "holding_value_cr": 13379.94,
         "ofs_cash_cr": 271.65
       }
     ],
-    "est_wealth_cr": 7645.5,
+    "est_wealth_cr": 13651.59,
     "ofs_cash_cr": 271.65,
-    "holding_value_cr": 7373.85,
+    "holding_value_cr": 13379.94,
     "city": "Nanekarwadi",
     "state": "Maharashtra",
     "sectors": [
@@ -2585,13 +2585,13 @@
         "exchange": "NSE",
         "listing_date": "2024-09-04",
         "sector": "Road Transport",
-        "holding_value_cr": 678.86,
+        "holding_value_cr": 238.37,
         "ofs_cash_cr": 270.54
       }
     ],
-    "est_wealth_cr": 949.4,
+    "est_wealth_cr": 508.91,
     "ofs_cash_cr": 270.54,
-    "holding_value_cr": 678.86,
+    "holding_value_cr": 238.37,
     "city": "Malviya Nagar",
     "state": "New Delhi",
     "sectors": [
@@ -2639,13 +2639,13 @@
         "exchange": "NSE",
         "listing_date": "2024-05-30",
         "sector": "Diversified Commercial Services",
-        "holding_value_cr": 759.35,
+        "holding_value_cr": 336.66,
         "ofs_cash_cr": 253.38
       }
     ],
-    "est_wealth_cr": 1012.73,
+    "est_wealth_cr": 590.04,
     "ofs_cash_cr": 253.38,
-    "holding_value_cr": 759.35,
+    "holding_value_cr": 336.66,
     "city": "Qutab Institutional Area",
     "state": "New Delhi",
     "sectors": [
@@ -2666,13 +2666,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-15",
         "sector": "Auto Components & Equipments",
-        "holding_value_cr": 2362.57,
+        "holding_value_cr": 4606.37,
         "ofs_cash_cr": 250.17
       }
     ],
-    "est_wealth_cr": 2612.74,
+    "est_wealth_cr": 4856.54,
     "ofs_cash_cr": 250.17,
-    "holding_value_cr": 2362.57,
+    "holding_value_cr": 4606.37,
     "city": "Naiwala",
     "state": "New Delhi",
     "sectors": [
@@ -2693,13 +2693,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-21",
         "sector": "Industrial Products",
-        "holding_value_cr": 2137.75,
+        "holding_value_cr": 2179.45,
         "ofs_cash_cr": 243.46
       }
     ],
-    "est_wealth_cr": 2381.21,
+    "est_wealth_cr": 2422.91,
     "ofs_cash_cr": 243.46,
-    "holding_value_cr": 2137.75,
+    "holding_value_cr": 2179.45,
     "city": "Runwal R Square",
     "state": "Maharashtra",
     "sectors": [
@@ -2747,13 +2747,13 @@
         "exchange": "NSE",
         "listing_date": "2025-07-01",
         "sector": "Industrial Gases",
-        "holding_value_cr": 2299.79,
+        "holding_value_cr": 1543.18,
         "ofs_cash_cr": 226.26
       }
     ],
-    "est_wealth_cr": 2526.05,
+    "est_wealth_cr": 1769.44,
     "ofs_cash_cr": 226.26,
-    "holding_value_cr": 2299.79,
+    "holding_value_cr": 1543.18,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -2774,13 +2774,13 @@
         "exchange": "NSE",
         "listing_date": "2025-07-01",
         "sector": "Industrial Gases",
-        "holding_value_cr": 2299.79,
+        "holding_value_cr": 1543.18,
         "ofs_cash_cr": 226.26
       }
     ],
-    "est_wealth_cr": 2526.05,
+    "est_wealth_cr": 1769.44,
     "ofs_cash_cr": 226.26,
-    "holding_value_cr": 2299.79,
+    "holding_value_cr": 1543.18,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -2828,13 +2828,13 @@
         "exchange": "NSE",
         "listing_date": "2026-03-02",
         "sector": "Power Generation",
-        "holding_value_cr": 6049.25,
+        "holding_value_cr": 7244.19,
         "ofs_cash_cr": 214.95
       }
     ],
-    "est_wealth_cr": 6264.2,
+    "est_wealth_cr": 7459.14,
     "ofs_cash_cr": 214.95,
-    "holding_value_cr": 6049.25,
+    "holding_value_cr": 7244.19,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -2936,13 +2936,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-28",
         "sector": "Heavy Electrical Equipment",
-        "holding_value_cr": 2041.27,
+        "holding_value_cr": 8257.22,
         "ofs_cash_cr": 204.96
       }
     ],
-    "est_wealth_cr": 2246.23,
+    "est_wealth_cr": 8462.18,
     "ofs_cash_cr": 204.96,
-    "holding_value_cr": 2041.27,
+    "holding_value_cr": 8257.22,
     "city": "I.D.A.Jeedimetla",
     "state": "Telangana",
     "sectors": [
@@ -2963,13 +2963,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-01",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 2580.82,
+        "holding_value_cr": 3260.12,
         "ofs_cash_cr": 204.79
       }
     ],
-    "est_wealth_cr": 2785.61,
+    "est_wealth_cr": 3464.91,
     "ofs_cash_cr": 204.79,
-    "holding_value_cr": 2580.82,
+    "holding_value_cr": 3260.12,
     "city": "Sanpada",
     "state": "Maharashtra",
     "sectors": [
@@ -3017,13 +3017,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-05",
         "sector": "Industrial Products",
-        "holding_value_cr": 1517.11,
+        "holding_value_cr": 8971.24,
         "ofs_cash_cr": 200
       }
     ],
-    "est_wealth_cr": 1717.11,
+    "est_wealth_cr": 9171.24,
     "ofs_cash_cr": 200,
-    "holding_value_cr": 1517.11,
+    "holding_value_cr": 8971.24,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -3125,13 +3125,13 @@
         "exchange": "NSE",
         "listing_date": "2023-08-31",
         "sector": "Iron & Steel Products",
-        "holding_value_cr": 935.62,
+        "holding_value_cr": 4020.39,
         "ofs_cash_cr": 189
       }
     ],
-    "est_wealth_cr": 1124.62,
+    "est_wealth_cr": 4209.39,
     "ofs_cash_cr": 189,
-    "holding_value_cr": 935.62,
+    "holding_value_cr": 4020.39,
     "city": "Village Chal",
     "state": "Maharashtra",
     "sectors": [
@@ -3314,13 +3314,13 @@
         "exchange": "NSE",
         "listing_date": "2023-09-21",
         "sector": "Waste Management",
-        "holding_value_cr": 817.73,
+        "holding_value_cr": 1141.99,
         "ofs_cash_cr": 175.01
       }
     ],
-    "est_wealth_cr": 992.74,
+    "est_wealth_cr": 1317,
     "ofs_cash_cr": 175.01,
-    "holding_value_cr": 817.73,
+    "holding_value_cr": 1141.99,
     "city": "Jasola",
     "state": "New Delhi",
     "sectors": [
@@ -3368,13 +3368,13 @@
         "exchange": "NSE",
         "listing_date": "2024-08-08",
         "sector": "Civil Construction",
-        "holding_value_cr": 1146.45,
+        "holding_value_cr": 1075.73,
         "ofs_cash_cr": 170.36
       }
     ],
-    "est_wealth_cr": 1316.81,
+    "est_wealth_cr": 1246.09,
     "ofs_cash_cr": 170.36,
-    "holding_value_cr": 1146.45,
+    "holding_value_cr": 1075.73,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -3800,13 +3800,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-04",
         "sector": "Hospital",
-        "holding_value_cr": 687.83,
+        "holding_value_cr": 940.71,
         "ofs_cash_cr": 145.3
       }
     ],
-    "est_wealth_cr": 833.13,
+    "est_wealth_cr": 1086.01,
     "ofs_cash_cr": 145.3,
-    "holding_value_cr": 687.83,
+    "holding_value_cr": 940.71,
     "city": null,
     "state": "Tamil Nadu",
     "sectors": [
@@ -3908,13 +3908,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-17",
         "sector": "Construction Vehicles",
-        "holding_value_cr": 1439.24,
+        "holding_value_cr": 1423.85,
         "ofs_cash_cr": 143.92
       }
     ],
-    "est_wealth_cr": 1583.16,
+    "est_wealth_cr": 1567.77,
     "ofs_cash_cr": 143.92,
-    "holding_value_cr": 1439.24,
+    "holding_value_cr": 1423.85,
     "city": "Peenya Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -4016,13 +4016,13 @@
         "exchange": "NSE",
         "listing_date": "2025-07-09",
         "sector": "Internet & Catalogue Retail",
-        "holding_value_cr": 1713.54,
+        "holding_value_cr": 1042.68,
         "ofs_cash_cr": 137
       }
     ],
-    "est_wealth_cr": 1850.54,
+    "est_wealth_cr": 1179.68,
     "ofs_cash_cr": 137,
-    "holding_value_cr": 1713.54,
+    "holding_value_cr": 1042.68,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -4097,13 +4097,13 @@
         "exchange": "NSE",
         "listing_date": "2025-12-15",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1120.42,
+        "holding_value_cr": 2442.72,
         "ofs_cash_cr": 129.9
       }
     ],
-    "est_wealth_cr": 1250.32,
+    "est_wealth_cr": 2572.62,
     "ofs_cash_cr": 129.9,
-    "holding_value_cr": 1120.42,
+    "holding_value_cr": 2442.72,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -4124,13 +4124,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 127.87
       }
     ],
-    "est_wealth_cr": 1366.08,
+    "est_wealth_cr": 2969.68,
     "ofs_cash_cr": 127.87,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -4178,13 +4178,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-02",
         "sector": "Breweries & Distilleries",
-        "holding_value_cr": 3179.6,
+        "holding_value_cr": 8864.72,
         "ofs_cash_cr": 125
       }
     ],
-    "est_wealth_cr": 3304.6,
+    "est_wealth_cr": 8989.72,
     "ofs_cash_cr": 125,
-    "holding_value_cr": 3179.6,
+    "holding_value_cr": 8864.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -4205,13 +4205,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-04",
         "sector": "Hospital",
-        "holding_value_cr": 687.83,
+        "holding_value_cr": 940.71,
         "ofs_cash_cr": 123.46
       }
     ],
-    "est_wealth_cr": 811.29,
+    "est_wealth_cr": 1064.17,
     "ofs_cash_cr": 123.46,
-    "holding_value_cr": 687.83,
+    "holding_value_cr": 940.71,
     "city": null,
     "state": "Tamil Nadu",
     "sectors": [
@@ -4664,13 +4664,13 @@
         "exchange": "NSE",
         "listing_date": "2026-06-12",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 63.25,
+        "holding_value_cr": 114.55,
         "ofs_cash_cr": 108.85
       }
     ],
-    "est_wealth_cr": 172.1,
+    "est_wealth_cr": 223.4,
     "ofs_cash_cr": 108.85,
-    "holding_value_cr": 63.25,
+    "holding_value_cr": 114.55,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -4718,13 +4718,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-17",
         "sector": "Construction Vehicles",
-        "holding_value_cr": 1439.24,
+        "holding_value_cr": 1423.85,
         "ofs_cash_cr": 107.94
       }
     ],
-    "est_wealth_cr": 1547.18,
+    "est_wealth_cr": 1531.79,
     "ofs_cash_cr": 107.94,
-    "holding_value_cr": 1439.24,
+    "holding_value_cr": 1423.85,
     "city": "Peenya Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -4745,13 +4745,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-17",
         "sector": "Construction Vehicles",
-        "holding_value_cr": 1439.24,
+        "holding_value_cr": 1423.85,
         "ofs_cash_cr": 107.94
       }
     ],
-    "est_wealth_cr": 1547.18,
+    "est_wealth_cr": 1531.79,
     "ofs_cash_cr": 107.94,
-    "holding_value_cr": 1439.24,
+    "holding_value_cr": 1423.85,
     "city": "Peenya Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -4799,13 +4799,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-04",
         "sector": "Hospital",
-        "holding_value_cr": 687.83,
+        "holding_value_cr": 940.71,
         "ofs_cash_cr": 105.72
       }
     ],
-    "est_wealth_cr": 793.55,
+    "est_wealth_cr": 1046.43,
     "ofs_cash_cr": 105.72,
-    "holding_value_cr": 687.83,
+    "holding_value_cr": 940.71,
     "city": null,
     "state": "Tamil Nadu",
     "sectors": [
@@ -4826,13 +4826,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-26",
         "sector": "Specialty Chemicals",
-        "holding_value_cr": 311.59,
+        "holding_value_cr": 138.49,
         "ofs_cash_cr": 105.13
       }
     ],
-    "est_wealth_cr": 416.72,
+    "est_wealth_cr": 243.62,
     "ofs_cash_cr": 105.13,
-    "holding_value_cr": 311.59,
+    "holding_value_cr": 138.49,
     "city": "Park Site",
     "state": "Maharashtra",
     "sectors": [
@@ -4853,13 +4853,13 @@
         "exchange": "NSE",
         "listing_date": "2026-09-08",
         "sector": "Gems, Jewellery And Watches",
-        "holding_value_cr": 620.84,
+        "holding_value_cr": 635.47,
         "ofs_cash_cr": 104.86
       }
     ],
-    "est_wealth_cr": 725.7,
+    "est_wealth_cr": 740.33,
     "ofs_cash_cr": 104.86,
-    "holding_value_cr": 620.84,
+    "holding_value_cr": 635.47,
     "city": null,
     "state": "Telangana",
     "sectors": [
@@ -4880,13 +4880,13 @@
         "exchange": "NSE",
         "listing_date": "2026-09-08",
         "sector": "Gems, Jewellery And Watches",
-        "holding_value_cr": 620.84,
+        "holding_value_cr": 635.47,
         "ofs_cash_cr": 104.86
       }
     ],
-    "est_wealth_cr": 725.7,
+    "est_wealth_cr": 740.33,
     "ofs_cash_cr": 104.86,
-    "holding_value_cr": 620.84,
+    "holding_value_cr": 635.47,
     "city": null,
     "state": "Telangana",
     "sectors": [
@@ -4934,13 +4934,13 @@
         "exchange": "NSE",
         "listing_date": "2024-08-06",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 4023.14,
+        "holding_value_cr": 4157.88,
         "ofs_cash_cr": 102.66
       }
     ],
-    "est_wealth_cr": 4125.8,
+    "est_wealth_cr": 4260.54,
     "ofs_cash_cr": 102.66,
-    "holding_value_cr": 4023.14,
+    "holding_value_cr": 4157.88,
     "city": "LSC Saraswati Vihar",
     "state": "New Delhi",
     "sectors": [
@@ -4961,13 +4961,13 @@
         "exchange": "NSE",
         "listing_date": "2024-08-06",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 4023.14,
+        "holding_value_cr": 4157.88,
         "ofs_cash_cr": 102.66
       }
     ],
-    "est_wealth_cr": 4125.8,
+    "est_wealth_cr": 4260.54,
     "ofs_cash_cr": 102.66,
-    "holding_value_cr": 4023.14,
+    "holding_value_cr": 4157.88,
     "city": "LSC Saraswati Vihar",
     "state": "New Delhi",
     "sectors": [
@@ -5015,13 +5015,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-22",
         "sector": "Business Process Outsourcing (BPO)/Knowledge Process Outsourcing (KPO)",
-        "holding_value_cr": 1596.96,
+        "holding_value_cr": 1548.12,
         "ofs_cash_cr": 101
       }
     ],
-    "est_wealth_cr": 1697.96,
+    "est_wealth_cr": 1649.12,
     "ofs_cash_cr": 101,
-    "holding_value_cr": 1596.96,
+    "holding_value_cr": 1548.12,
     "city": "Bidhan Nagar",
     "state": "West Bengal",
     "sectors": [
@@ -5042,13 +5042,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-22",
         "sector": "Business Process Outsourcing (BPO)/Knowledge Process Outsourcing (KPO)",
-        "holding_value_cr": 1596.96,
+        "holding_value_cr": 1548.12,
         "ofs_cash_cr": 101
       }
     ],
-    "est_wealth_cr": 1697.96,
+    "est_wealth_cr": 1649.12,
     "ofs_cash_cr": 101,
-    "holding_value_cr": 1596.96,
+    "holding_value_cr": 1548.12,
     "city": "Bidhan Nagar",
     "state": "West Bengal",
     "sectors": [
@@ -5177,13 +5177,13 @@
         "exchange": "NSE",
         "listing_date": "2024-03-05",
         "sector": "Heavy Electrical Equipment",
-        "holding_value_cr": 1193.62,
+        "holding_value_cr": 1150.26,
         "ofs_cash_cr": 100
       }
     ],
-    "est_wealth_cr": 1293.62,
+    "est_wealth_cr": 1250.26,
     "ofs_cash_cr": 100,
-    "holding_value_cr": 1193.62,
+    "holding_value_cr": 1150.26,
     "city": "Chambaghat",
     "state": "Himachal Pradesh",
     "sectors": [
@@ -5285,13 +5285,13 @@
         "exchange": "NSE",
         "listing_date": "2026-06-10",
         "sector": "Aluminium, Copper & Zinc Products",
-        "holding_value_cr": 3532.93,
+        "holding_value_cr": 3798.82,
         "ofs_cash_cr": 95.22
       }
     ],
-    "est_wealth_cr": 3628.15,
+    "est_wealth_cr": 3894.04,
     "ofs_cash_cr": 95.22,
-    "holding_value_cr": 3532.93,
+    "holding_value_cr": 3798.82,
     "city": "L & T Business Park",
     "state": "Haryana",
     "sectors": [
@@ -5420,13 +5420,13 @@
         "exchange": "NSE",
         "listing_date": "2024-06-26",
         "sector": "Industrial Products",
-        "holding_value_cr": 983.57,
+        "holding_value_cr": 2522.06,
         "ofs_cash_cr": 93.01
       }
     ],
-    "est_wealth_cr": 1076.58,
+    "est_wealth_cr": 2615.07,
     "ofs_cash_cr": 93.01,
-    "holding_value_cr": 983.57,
+    "holding_value_cr": 2522.06,
     "city": "Village Tatarpur",
     "state": "Haryana",
     "sectors": [
@@ -5528,13 +5528,13 @@
         "exchange": "NSE",
         "listing_date": "2024-10-15",
         "sector": "Residential, Commercial Projects",
-        "holding_value_cr": 597.16,
+        "holding_value_cr": 948.79,
         "ofs_cash_cr": 90.25
       }
     ],
-    "est_wealth_cr": 687.41,
+    "est_wealth_cr": 1039.04,
     "ofs_cash_cr": 90.25,
-    "holding_value_cr": 597.16,
+    "holding_value_cr": 948.79,
     "city": "Bandra Kurla Complex",
     "state": "Maharashtra",
     "sectors": [
@@ -5555,13 +5555,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-17",
         "sector": "Construction Vehicles",
-        "holding_value_cr": 1439.24,
+        "holding_value_cr": 1423.85,
         "ofs_cash_cr": 89.95
       }
     ],
-    "est_wealth_cr": 1529.19,
+    "est_wealth_cr": 1513.8,
     "ofs_cash_cr": 89.95,
-    "holding_value_cr": 1439.24,
+    "holding_value_cr": 1423.85,
     "city": "Peenya Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -5582,13 +5582,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-05",
         "sector": "E-Retail/ E-Commerce",
-        "holding_value_cr": 552.67,
+        "holding_value_cr": 524.01,
         "ofs_cash_cr": 88.34
       }
     ],
-    "est_wealth_cr": 641.01,
+    "est_wealth_cr": 612.35,
     "ofs_cash_cr": 88.34,
-    "holding_value_cr": 552.67,
+    "holding_value_cr": 524.01,
     "city": "Okhla Industrial Area",
     "state": "New Delhi",
     "sectors": [
@@ -5636,13 +5636,13 @@
         "exchange": "NSE",
         "listing_date": "2024-12-27",
         "sector": "Stockbroking & Allied",
-        "holding_value_cr": 800.16,
+        "holding_value_cr": 401.95,
         "ofs_cash_cr": 87.7
       }
     ],
-    "est_wealth_cr": 887.86,
+    "est_wealth_cr": 489.65,
     "ofs_cash_cr": 87.7,
-    "holding_value_cr": 800.16,
+    "holding_value_cr": 401.95,
     "city": "Rotunda Building",
     "state": "Maharashtra",
     "sectors": [
@@ -5717,13 +5717,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-04",
         "sector": "Hospital",
-        "holding_value_cr": 687.83,
+        "holding_value_cr": 940.71,
         "ofs_cash_cr": 87.48
       }
     ],
-    "est_wealth_cr": 775.31,
+    "est_wealth_cr": 1028.19,
     "ofs_cash_cr": 87.48,
-    "holding_value_cr": 687.83,
+    "holding_value_cr": 940.71,
     "city": null,
     "state": "Tamil Nadu",
     "sectors": [
@@ -6068,13 +6068,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-30",
         "sector": "Non Banking Financial Company (NBFC)",
-        "holding_value_cr": 3184.47,
+        "holding_value_cr": 3109.53,
         "ofs_cash_cr": 76.65
       }
     ],
-    "est_wealth_cr": 3261.12,
+    "est_wealth_cr": 3186.18,
     "ofs_cash_cr": 76.65,
-    "holding_value_cr": 3184.47,
+    "holding_value_cr": 3109.53,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -6095,13 +6095,13 @@
         "exchange": "NSE",
         "listing_date": "2025-12-15",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1120.42,
+        "holding_value_cr": 2442.72,
         "ofs_cash_cr": 76.64
       }
     ],
-    "est_wealth_cr": 1197.06,
+    "est_wealth_cr": 2519.36,
     "ofs_cash_cr": 76.64,
-    "holding_value_cr": 1120.42,
+    "holding_value_cr": 2442.72,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -6122,13 +6122,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-04",
         "sector": "Hospital",
-        "holding_value_cr": 687.83,
+        "holding_value_cr": 940.71,
         "ofs_cash_cr": 75.73
       }
     ],
-    "est_wealth_cr": 763.56,
+    "est_wealth_cr": 1016.44,
     "ofs_cash_cr": 75.73,
-    "holding_value_cr": 687.83,
+    "holding_value_cr": 940.71,
     "city": null,
     "state": "Tamil Nadu",
     "sectors": [
@@ -6230,13 +6230,13 @@
         "exchange": "NSE",
         "listing_date": "2026-02-27",
         "sector": "Healthcare Service Provider",
-        "holding_value_cr": 409.99,
+        "holding_value_cr": 505.87,
         "ofs_cash_cr": 75
       }
     ],
-    "est_wealth_cr": 484.99,
+    "est_wealth_cr": 580.87,
     "ofs_cash_cr": 75,
-    "holding_value_cr": 409.99,
+    "holding_value_cr": 505.87,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -6284,13 +6284,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-07",
         "sector": "Logistics Solution Provider",
-        "holding_value_cr": 442.41,
+        "holding_value_cr": 184.72,
         "ofs_cash_cr": 73.5
       }
     ],
-    "est_wealth_cr": 515.91,
+    "est_wealth_cr": 258.22,
     "ofs_cash_cr": 73.5,
-    "holding_value_cr": 442.41,
+    "holding_value_cr": 184.72,
     "city": null,
     "state": "Tamil Nadu",
     "sectors": [
@@ -6311,13 +6311,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-07",
         "sector": "Logistics Solution Provider",
-        "holding_value_cr": 442.41,
+        "holding_value_cr": 184.72,
         "ofs_cash_cr": 73.5
       }
     ],
-    "est_wealth_cr": 515.91,
+    "est_wealth_cr": 258.22,
     "ofs_cash_cr": 73.5,
-    "holding_value_cr": 442.41,
+    "holding_value_cr": 184.72,
     "city": null,
     "state": "Tamil Nadu",
     "sectors": [
@@ -6608,13 +6608,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-31",
         "sector": "Precious Metals",
-        "holding_value_cr": 1965.9,
+        "holding_value_cr": 2190.81,
         "ofs_cash_cr": 69.4
       }
     ],
-    "est_wealth_cr": 2035.3,
+    "est_wealth_cr": 2260.21,
     "ofs_cash_cr": 69.4,
-    "holding_value_cr": 1965.9,
+    "holding_value_cr": 2190.81,
     "city": "Trade World",
     "state": "Maharashtra",
     "sectors": [
@@ -6635,13 +6635,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-31",
         "sector": "Precious Metals",
-        "holding_value_cr": 1965.9,
+        "holding_value_cr": 2190.81,
         "ofs_cash_cr": 69.4
       }
     ],
-    "est_wealth_cr": 2035.3,
+    "est_wealth_cr": 2260.21,
     "ofs_cash_cr": 69.4,
-    "holding_value_cr": 1965.9,
+    "holding_value_cr": 2190.81,
     "city": "Trade World",
     "state": "Maharashtra",
     "sectors": [
@@ -6743,13 +6743,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-31",
         "sector": "Precious Metals",
-        "holding_value_cr": 1965.9,
+        "holding_value_cr": 2190.81,
         "ofs_cash_cr": 66.2
       }
     ],
-    "est_wealth_cr": 2032.1,
+    "est_wealth_cr": 2257.01,
     "ofs_cash_cr": 66.2,
-    "holding_value_cr": 1965.9,
+    "holding_value_cr": 2190.81,
     "city": "Trade World",
     "state": "Maharashtra",
     "sectors": [
@@ -6905,13 +6905,13 @@
         "exchange": "NSE",
         "listing_date": "2025-09-26",
         "sector": "Civil Construction",
-        "holding_value_cr": 1220.14,
+        "holding_value_cr": 753.93,
         "ofs_cash_cr": 61.2
       }
     ],
-    "est_wealth_cr": 1281.34,
+    "est_wealth_cr": 815.13,
     "ofs_cash_cr": 61.2,
-    "holding_value_cr": 1220.14,
+    "holding_value_cr": 753.93,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -6932,13 +6932,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-19",
         "sector": "Iron & Steel Products",
-        "holding_value_cr": 284.69,
+        "holding_value_cr": 390.17,
         "ofs_cash_cr": 61.09
       }
     ],
-    "est_wealth_cr": 345.78,
+    "est_wealth_cr": 451.26,
     "ofs_cash_cr": 61.09,
-    "holding_value_cr": 284.69,
+    "holding_value_cr": 390.17,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -7013,13 +7013,13 @@
         "exchange": "NSE",
         "listing_date": "2024-11-22",
         "sector": "Transport Related Services",
-        "holding_value_cr": 430.87,
+        "holding_value_cr": 776.87,
         "ofs_cash_cr": 60.57
       }
     ],
-    "est_wealth_cr": 491.44,
+    "est_wealth_cr": 837.44,
     "ofs_cash_cr": 60.57,
-    "holding_value_cr": 430.87,
+    "holding_value_cr": 776.87,
     "city": "Kadubeesanahalli",
     "state": "Karnataka",
     "sectors": [
@@ -7094,13 +7094,13 @@
         "exchange": "NSE",
         "listing_date": "2024-02-16",
         "sector": "Pharmacy Retail",
-        "holding_value_cr": 792.01,
+        "holding_value_cr": 2150.12,
         "ofs_cash_cr": 59.15
       }
     ],
-    "est_wealth_cr": 851.16,
+    "est_wealth_cr": 2209.27,
     "ofs_cash_cr": 59.15,
-    "holding_value_cr": 792.01,
+    "holding_value_cr": 2150.12,
     "city": null,
     "state": "Haryana",
     "sectors": [
@@ -7148,13 +7148,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-19",
         "sector": "Iron & Steel Products",
-        "holding_value_cr": 284.69,
+        "holding_value_cr": 390.17,
         "ofs_cash_cr": 55.39
       }
     ],
-    "est_wealth_cr": 340.08,
+    "est_wealth_cr": 445.56,
     "ofs_cash_cr": 55.39,
-    "holding_value_cr": 284.69,
+    "holding_value_cr": 390.17,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -7256,13 +7256,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-12",
         "sector": "Diversified Metals",
-        "holding_value_cr": 564.82,
+        "holding_value_cr": 405.07,
         "ofs_cash_cr": 52.93
       }
     ],
-    "est_wealth_cr": 617.75,
+    "est_wealth_cr": 458,
     "ofs_cash_cr": 52.93,
-    "holding_value_cr": 564.82,
+    "holding_value_cr": 405.07,
     "city": "Village Sultanpur",
     "state": "New Delhi",
     "sectors": [
@@ -7283,13 +7283,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-12",
         "sector": "Diversified Metals",
-        "holding_value_cr": 564.82,
+        "holding_value_cr": 405.07,
         "ofs_cash_cr": 52.93
       }
     ],
-    "est_wealth_cr": 617.75,
+    "est_wealth_cr": 458,
     "ofs_cash_cr": 52.93,
-    "holding_value_cr": 564.82,
+    "holding_value_cr": 405.07,
     "city": "Village Sultanpur",
     "state": "New Delhi",
     "sectors": [
@@ -7391,13 +7391,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-26",
         "sector": "Specialty Chemicals",
-        "holding_value_cr": 311.59,
+        "holding_value_cr": 138.49,
         "ofs_cash_cr": 51.72
       }
     ],
-    "est_wealth_cr": 363.31,
+    "est_wealth_cr": 190.21,
     "ofs_cash_cr": 51.72,
-    "holding_value_cr": 311.59,
+    "holding_value_cr": 138.49,
     "city": "Park Site",
     "state": "Maharashtra",
     "sectors": [
@@ -7445,13 +7445,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 51.4
       }
     ],
-    "est_wealth_cr": 303.2,
+    "est_wealth_cr": 255.12,
     "ofs_cash_cr": 51.4,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -7553,13 +7553,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-26",
         "sector": "Specialty Chemicals",
-        "holding_value_cr": 311.59,
+        "holding_value_cr": 138.49,
         "ofs_cash_cr": 50.34
       }
     ],
-    "est_wealth_cr": 361.93,
+    "est_wealth_cr": 188.83,
     "ofs_cash_cr": 50.34,
-    "holding_value_cr": 311.59,
+    "holding_value_cr": 138.49,
     "city": "Park Site",
     "state": "Maharashtra",
     "sectors": [
@@ -7688,13 +7688,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-10",
         "sector": "Other Bank",
-        "holding_value_cr": 1957.5,
+        "holding_value_cr": 1386.42,
         "ofs_cash_cr": 49.26
       }
     ],
-    "est_wealth_cr": 2006.76,
+    "est_wealth_cr": 1435.68,
     "ofs_cash_cr": 49.26,
-    "holding_value_cr": 1957.5,
+    "holding_value_cr": 1386.42,
     "city": "ESAF Bhavan",
     "state": "Kerala",
     "sectors": [
@@ -7958,13 +7958,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 47.52
       }
     ],
-    "est_wealth_cr": 1285.73,
+    "est_wealth_cr": 2889.33,
     "ofs_cash_cr": 47.52,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -8147,13 +8147,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 45.36
       }
     ],
-    "est_wealth_cr": 1283.57,
+    "est_wealth_cr": 2887.17,
     "ofs_cash_cr": 45.36,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -8271,6 +8271,33 @@
     "confidence": "LOW",
     "latest_listing_date": "2024-12-31",
     "qualifies": true
+  },
+  {
+    "person": "Mukul Gupta",
+    "companies": [
+      {
+        "company": "CapitalNumbers Infotech Ltd.",
+        "ticker": "CNINFOTECH",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2025-01-27",
+        "sector": "Computers - Software & Consulting",
+        "holding_value_cr": 36.77,
+        "ofs_cash_cr": 44.92
+      }
+    ],
+    "est_wealth_cr": 81.69,
+    "ofs_cash_cr": 44.92,
+    "holding_value_cr": 36.77,
+    "city": "East Tower",
+    "state": "West Bengal",
+    "sectors": [
+      "Computers - Software & Consulting"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-27",
+    "qualifies": false
   },
   {
     "person": "Vision Projects & Finvest Pvt.ltd.",
@@ -8435,6 +8462,33 @@
     "qualifies": true
   },
   {
+    "person": "Sanjay Manohar Vazirani",
+    "companies": [
+      {
+        "company": "Foodlink F&B Holdings (India) Ltd.",
+        "ticker": null,
+        "role": "Promoter",
+        "exchange": "NSE",
+        "listing_date": "2026-11-30",
+        "sector": "Restaurants",
+        "holding_value_cr": 589.61,
+        "ofs_cash_cr": 43.67
+      }
+    ],
+    "est_wealth_cr": 633.28,
+    "ofs_cash_cr": 43.67,
+    "holding_value_cr": 589.61,
+    "city": null,
+    "state": "Maharashtra",
+    "sectors": [
+      "Restaurants"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "HIGH",
+    "latest_listing_date": "2026-11-30",
+    "qualifies": true
+  },
+  {
     "person": "Laxmi Pat Bothra",
     "companies": [
       {
@@ -8444,7 +8498,7 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 28.29
       },
       {
@@ -8454,13 +8508,13 @@
         "exchange": "NSE",
         "listing_date": "2024-01-30",
         "sector": "Household Appliances",
-        "holding_value_cr": 117.73,
+        "holding_value_cr": 76.75,
         "ofs_cash_cr": 15.34
       }
     ],
-    "est_wealth_cr": 244.02,
+    "est_wealth_cr": 205.34,
     "ofs_cash_cr": 43.63,
-    "holding_value_cr": 200.39,
+    "holding_value_cr": 161.71,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -8644,13 +8698,13 @@
         "exchange": "NSE",
         "listing_date": "2025-09-29",
         "sector": "Packaged Foods",
-        "holding_value_cr": 416.85,
+        "holding_value_cr": 233.76,
         "ofs_cash_cr": 43.18
       }
     ],
-    "est_wealth_cr": 460.03,
+    "est_wealth_cr": 276.94,
     "ofs_cash_cr": 43.18,
-    "holding_value_cr": 416.85,
+    "holding_value_cr": 233.76,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -8698,13 +8752,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 42.34
       }
     ],
-    "est_wealth_cr": 1280.55,
+    "est_wealth_cr": 2884.15,
     "ofs_cash_cr": 42.34,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -8725,13 +8779,13 @@
         "exchange": "NSE",
         "listing_date": "2025-09-23",
         "sector": "Furniture, Home Furnishing",
-        "holding_value_cr": 442.39,
+        "holding_value_cr": 333.12,
         "ofs_cash_cr": 40.93
       }
     ],
-    "est_wealth_cr": 483.32,
+    "est_wealth_cr": 374.05,
     "ofs_cash_cr": 40.93,
-    "holding_value_cr": 442.39,
+    "holding_value_cr": 333.12,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -8752,13 +8806,13 @@
         "exchange": "NSE",
         "listing_date": "2025-09-23",
         "sector": "Furniture, Home Furnishing",
-        "holding_value_cr": 442.39,
+        "holding_value_cr": 333.12,
         "ofs_cash_cr": 40.93
       }
     ],
-    "est_wealth_cr": 483.32,
+    "est_wealth_cr": 374.05,
     "ofs_cash_cr": 40.93,
-    "holding_value_cr": 442.39,
+    "holding_value_cr": 333.12,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -8833,13 +8887,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-14",
         "sector": "Houseware",
-        "holding_value_cr": 421.22,
+        "holding_value_cr": 300.51,
         "ofs_cash_cr": 40.2
       }
     ],
-    "est_wealth_cr": 461.42,
+    "est_wealth_cr": 340.71,
     "ofs_cash_cr": 40.2,
-    "holding_value_cr": 421.22,
+    "holding_value_cr": 300.51,
     "city": "Wadala",
     "state": "Maharashtra",
     "sectors": [
@@ -8860,13 +8914,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-14",
         "sector": "Houseware",
-        "holding_value_cr": 421.22,
+        "holding_value_cr": 300.51,
         "ofs_cash_cr": 40.2
       }
     ],
-    "est_wealth_cr": 461.42,
+    "est_wealth_cr": 340.71,
     "ofs_cash_cr": 40.2,
-    "holding_value_cr": 421.22,
+    "holding_value_cr": 300.51,
     "city": "Wadala",
     "state": "Maharashtra",
     "sectors": [
@@ -8887,13 +8941,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-14",
         "sector": "Houseware",
-        "holding_value_cr": 421.22,
+        "holding_value_cr": 300.51,
         "ofs_cash_cr": 40.2
       }
     ],
-    "est_wealth_cr": 461.42,
+    "est_wealth_cr": 340.71,
     "ofs_cash_cr": 40.2,
-    "holding_value_cr": 421.22,
+    "holding_value_cr": 300.51,
     "city": "Wadala",
     "state": "Maharashtra",
     "sectors": [
@@ -8941,13 +8995,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 39.65
       }
     ],
-    "est_wealth_cr": 291.45,
+    "est_wealth_cr": 243.37,
     "ofs_cash_cr": 39.65,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -8968,13 +9022,13 @@
         "exchange": "NSE",
         "listing_date": "2024-02-16",
         "sector": "Pharmacy Retail",
-        "holding_value_cr": 792.01,
+        "holding_value_cr": 2150.12,
         "ofs_cash_cr": 39.43
       }
     ],
-    "est_wealth_cr": 831.44,
+    "est_wealth_cr": 2189.55,
     "ofs_cash_cr": 39.43,
-    "holding_value_cr": 792.01,
+    "holding_value_cr": 2150.12,
     "city": null,
     "state": "Haryana",
     "sectors": [
@@ -9049,13 +9103,13 @@
         "exchange": "NSE",
         "listing_date": "2024-10-28",
         "sector": "Civil Construction",
-        "holding_value_cr": 342.78,
+        "holding_value_cr": 100.73,
         "ofs_cash_cr": 38.98
       }
     ],
-    "est_wealth_cr": 381.76,
+    "est_wealth_cr": 139.71,
     "ofs_cash_cr": 38.98,
-    "holding_value_cr": 342.78,
+    "holding_value_cr": 100.73,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -9064,7 +9118,7 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2024-10-28",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Puneet Talesara",
@@ -9157,13 +9211,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-30",
         "sector": "Lubricants",
-        "holding_value_cr": 356.33,
+        "holding_value_cr": 539.47,
         "ofs_cash_cr": 38.03
       }
     ],
-    "est_wealth_cr": 394.36,
+    "est_wealth_cr": 577.5,
     "ofs_cash_cr": 38.03,
-    "holding_value_cr": 356.33,
+    "holding_value_cr": 539.47,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -9184,13 +9238,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-30",
         "sector": "Lubricants",
-        "holding_value_cr": 356.33,
+        "holding_value_cr": 539.47,
         "ofs_cash_cr": 38.03
       }
     ],
-    "est_wealth_cr": 394.36,
+    "est_wealth_cr": 577.5,
     "ofs_cash_cr": 38.03,
-    "holding_value_cr": 356.33,
+    "holding_value_cr": 539.47,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -9211,13 +9265,13 @@
         "exchange": "NSE",
         "listing_date": "2023-11-30",
         "sector": "Lubricants",
-        "holding_value_cr": 356.33,
+        "holding_value_cr": 539.47,
         "ofs_cash_cr": 38.03
       }
     ],
-    "est_wealth_cr": 394.36,
+    "est_wealth_cr": 577.5,
     "ofs_cash_cr": 38.03,
-    "holding_value_cr": 356.33,
+    "holding_value_cr": 539.47,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -9238,7 +9292,7 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 20.4
       },
       {
@@ -9248,13 +9302,13 @@
         "exchange": "NSE",
         "listing_date": "2024-01-30",
         "sector": "Household Appliances",
-        "holding_value_cr": 117.73,
+        "holding_value_cr": 76.75,
         "ofs_cash_cr": 17.22
       }
     ],
-    "est_wealth_cr": 238.01,
+    "est_wealth_cr": 199.33,
     "ofs_cash_cr": 37.62,
-    "holding_value_cr": 200.39,
+    "holding_value_cr": 161.71,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -9276,7 +9330,7 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 20.32
       },
       {
@@ -9286,13 +9340,13 @@
         "exchange": "NSE",
         "listing_date": "2024-01-30",
         "sector": "Household Appliances",
-        "holding_value_cr": 117.73,
+        "holding_value_cr": 76.75,
         "ofs_cash_cr": 17.22
       }
     ],
-    "est_wealth_cr": 237.93,
+    "est_wealth_cr": 199.25,
     "ofs_cash_cr": 37.54,
-    "holding_value_cr": 200.39,
+    "holding_value_cr": 161.71,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -9395,13 +9449,13 @@
         "exchange": "NSE",
         "listing_date": "2024-08-08",
         "sector": "Civil Construction",
-        "holding_value_cr": 1146.45,
+        "holding_value_cr": 1075.73,
         "ofs_cash_cr": 36.89
       }
     ],
-    "est_wealth_cr": 1183.34,
+    "est_wealth_cr": 1112.62,
     "ofs_cash_cr": 36.89,
-    "holding_value_cr": 1146.45,
+    "holding_value_cr": 1075.73,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -9422,13 +9476,13 @@
         "exchange": "NSE",
         "listing_date": "2024-08-08",
         "sector": "Civil Construction",
-        "holding_value_cr": 1146.45,
+        "holding_value_cr": 1075.73,
         "ofs_cash_cr": 36.69
       }
     ],
-    "est_wealth_cr": 1183.14,
+    "est_wealth_cr": 1112.42,
     "ofs_cash_cr": 36.69,
-    "holding_value_cr": 1146.45,
+    "holding_value_cr": 1075.73,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -9638,13 +9692,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-08-10",
         "sector": "Heavy Electrical Equipment",
-        "holding_value_cr": 440.5,
+        "holding_value_cr": 659.78,
         "ofs_cash_cr": 35.12
       }
     ],
-    "est_wealth_cr": 475.62,
+    "est_wealth_cr": 694.9,
     "ofs_cash_cr": 35.12,
-    "holding_value_cr": 440.5,
+    "holding_value_cr": 659.78,
     "city": "Vapi",
     "state": "Gujarat",
     "sectors": [
@@ -10097,13 +10151,13 @@
         "exchange": "NSE",
         "listing_date": "2025-09-29",
         "sector": "Heavy Electrical Equipment",
-        "holding_value_cr": 5042.53,
+        "holding_value_cr": 9631.72,
         "ofs_cash_cr": 32.87
       }
     ],
-    "est_wealth_cr": 5075.4,
+    "est_wealth_cr": 9664.59,
     "ofs_cash_cr": 32.87,
-    "holding_value_cr": 5042.53,
+    "holding_value_cr": 9631.72,
     "city": "GIDC Estate",
     "state": "Gujarat",
     "sectors": [
@@ -10124,13 +10178,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 32.63
       }
     ],
-    "est_wealth_cr": 115.29,
+    "est_wealth_cr": 117.59,
     "ofs_cash_cr": 32.63,
-    "holding_value_cr": 82.66,
+    "holding_value_cr": 84.96,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -10151,13 +10205,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 32.3
       }
     ],
-    "est_wealth_cr": 284.1,
+    "est_wealth_cr": 236.02,
     "ofs_cash_cr": 32.3,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -10178,13 +10232,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 32.3
       }
     ],
-    "est_wealth_cr": 284.1,
+    "est_wealth_cr": 236.02,
     "ofs_cash_cr": 32.3,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -10205,13 +10259,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 32.3
       }
     ],
-    "est_wealth_cr": 284.1,
+    "est_wealth_cr": 236.02,
     "ofs_cash_cr": 32.3,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -10232,13 +10286,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 32.3
       }
     ],
-    "est_wealth_cr": 284.1,
+    "est_wealth_cr": 236.02,
     "ofs_cash_cr": 32.3,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -10259,13 +10313,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 32.3
       }
     ],
-    "est_wealth_cr": 284.1,
+    "est_wealth_cr": 236.02,
     "ofs_cash_cr": 32.3,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -10448,13 +10502,13 @@
         "exchange": "NSE",
         "listing_date": "2024-11-29",
         "sector": "Water Supply & Management",
-        "holding_value_cr": 454.75,
+        "holding_value_cr": 509.34,
         "ofs_cash_cr": 31.58
       }
     ],
-    "est_wealth_cr": 486.33,
+    "est_wealth_cr": 540.92,
     "ofs_cash_cr": 31.58,
-    "holding_value_cr": 454.75,
+    "holding_value_cr": 509.34,
     "city": "RG Metro Arcade",
     "state": "New Delhi",
     "sectors": [
@@ -10475,13 +10529,13 @@
         "exchange": "NSE",
         "listing_date": "2024-11-29",
         "sector": "Water Supply & Management",
-        "holding_value_cr": 454.75,
+        "holding_value_cr": 509.34,
         "ofs_cash_cr": 31.58
       }
     ],
-    "est_wealth_cr": 486.33,
+    "est_wealth_cr": 540.92,
     "ofs_cash_cr": 31.58,
-    "holding_value_cr": 454.75,
+    "holding_value_cr": 509.34,
     "city": "RG Metro Arcade",
     "state": "New Delhi",
     "sectors": [
@@ -10574,6 +10628,33 @@
     "qualifies": true
   },
   {
+    "person": "Herprit Gupta",
+    "companies": [
+      {
+        "company": "CapitalNumbers Infotech Ltd.",
+        "ticker": "CNINFOTECH",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2025-01-27",
+        "sector": "Computers - Software & Consulting",
+        "holding_value_cr": 36.77,
+        "ofs_cash_cr": 31.25
+      }
+    ],
+    "est_wealth_cr": 68.02,
+    "ofs_cash_cr": 31.25,
+    "holding_value_cr": 36.77,
+    "city": "East Tower",
+    "state": "West Bengal",
+    "sectors": [
+      "Computers - Software & Consulting"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-27",
+    "qualifies": false
+  },
+  {
     "person": "Paresh Vrajlal Dattani",
     "companies": [
       {
@@ -10637,13 +10718,13 @@
         "exchange": "NSE",
         "listing_date": "2024-11-22",
         "sector": "Transport Related Services",
-        "holding_value_cr": 430.87,
+        "holding_value_cr": 776.87,
         "ofs_cash_cr": 30.29
       }
     ],
-    "est_wealth_cr": 461.16,
+    "est_wealth_cr": 807.16,
     "ofs_cash_cr": 30.29,
-    "holding_value_cr": 430.87,
+    "holding_value_cr": 776.87,
     "city": "Kadubeesanahalli",
     "state": "Karnataka",
     "sectors": [
@@ -10664,13 +10745,13 @@
         "exchange": "NSE",
         "listing_date": "2024-11-22",
         "sector": "Transport Related Services",
-        "holding_value_cr": 430.87,
+        "holding_value_cr": 776.87,
         "ofs_cash_cr": 30.29
       }
     ],
-    "est_wealth_cr": 461.16,
+    "est_wealth_cr": 807.16,
     "ofs_cash_cr": 30.29,
-    "holding_value_cr": 430.87,
+    "holding_value_cr": 776.87,
     "city": "Kadubeesanahalli",
     "state": "Karnataka",
     "sectors": [
@@ -10880,13 +10961,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-26",
         "sector": "Asset Management Company",
-        "holding_value_cr": 407.84,
+        "holding_value_cr": 316.46,
         "ofs_cash_cr": 29.35
       }
     ],
-    "est_wealth_cr": 437.19,
+    "est_wealth_cr": 345.81,
     "ofs_cash_cr": 29.35,
-    "holding_value_cr": 407.84,
+    "holding_value_cr": 316.46,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -10934,7 +11015,7 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 2.04
       },
       {
@@ -10944,13 +11025,13 @@
         "exchange": "NSE",
         "listing_date": "2024-01-30",
         "sector": "Household Appliances",
-        "holding_value_cr": 117.73,
+        "holding_value_cr": 76.75,
         "ofs_cash_cr": 26.98
       }
     ],
-    "est_wealth_cr": 229.41,
+    "est_wealth_cr": 190.73,
     "ofs_cash_cr": 29.02,
-    "holding_value_cr": 200.39,
+    "holding_value_cr": 161.71,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -10972,13 +11053,13 @@
         "exchange": "NSE",
         "listing_date": "2025-09-23",
         "sector": "Furniture, Home Furnishing",
-        "holding_value_cr": 442.39,
+        "holding_value_cr": 333.12,
         "ofs_cash_cr": 28.26
       }
     ],
-    "est_wealth_cr": 470.65,
+    "est_wealth_cr": 361.38,
     "ofs_cash_cr": 28.26,
-    "holding_value_cr": 442.39,
+    "holding_value_cr": 333.12,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -11053,13 +11134,13 @@
         "exchange": "NSE",
         "listing_date": "2025-09-23",
         "sector": "Furniture, Home Furnishing",
-        "holding_value_cr": 442.39,
+        "holding_value_cr": 333.12,
         "ofs_cash_cr": 27.89
       }
     ],
-    "est_wealth_cr": 470.28,
+    "est_wealth_cr": 361.01,
     "ofs_cash_cr": 27.89,
-    "holding_value_cr": 442.39,
+    "holding_value_cr": 333.12,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -11161,7 +11242,7 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 20.6
       },
       {
@@ -11171,13 +11252,13 @@
         "exchange": "NSE",
         "listing_date": "2024-01-30",
         "sector": "Household Appliances",
-        "holding_value_cr": 117.73,
+        "holding_value_cr": 76.75,
         "ofs_cash_cr": 6.59
       }
     ],
-    "est_wealth_cr": 227.58,
+    "est_wealth_cr": 188.9,
     "ofs_cash_cr": 27.19,
-    "holding_value_cr": 200.39,
+    "holding_value_cr": 161.71,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -11199,7 +11280,7 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 20.52
       },
       {
@@ -11209,13 +11290,13 @@
         "exchange": "NSE",
         "listing_date": "2024-01-30",
         "sector": "Household Appliances",
-        "holding_value_cr": 117.73,
+        "holding_value_cr": 76.75,
         "ofs_cash_cr": 6.59
       }
     ],
-    "est_wealth_cr": 227.5,
+    "est_wealth_cr": 188.82,
     "ofs_cash_cr": 27.11,
-    "holding_value_cr": 200.39,
+    "holding_value_cr": 161.71,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -11237,7 +11318,7 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 15.64
       },
       {
@@ -11247,13 +11328,13 @@
         "exchange": "NSE",
         "listing_date": "2024-01-30",
         "sector": "Household Appliances",
-        "holding_value_cr": 117.73,
+        "holding_value_cr": 76.75,
         "ofs_cash_cr": 10.19
       }
     ],
-    "est_wealth_cr": 226.22,
+    "est_wealth_cr": 187.54,
     "ofs_cash_cr": 25.83,
-    "holding_value_cr": 200.39,
+    "holding_value_cr": 161.71,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -11312,13 +11393,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-04-02",
         "sector": "Other Electrical Equipment",
-        "holding_value_cr": 173.39,
+        "holding_value_cr": 27.53,
         "ofs_cash_cr": 12.74
       }
     ],
-    "est_wealth_cr": 389.66,
+    "est_wealth_cr": 243.8,
     "ofs_cash_cr": 25.59,
-    "holding_value_cr": 364.07,
+    "holding_value_cr": 218.21,
     "city": "Bagru",
     "state": "Rajasthan",
     "sectors": [
@@ -11385,6 +11466,60 @@
     "qualifies": true
   },
   {
+    "person": "Sanjay Mansukhlal Rajani",
+    "companies": [
+      {
+        "company": "DOMS Industries Ltd.",
+        "ticker": "DOMS",
+        "role": "Promoter",
+        "exchange": "NSE",
+        "listing_date": "2023-12-20",
+        "sector": "Stationary",
+        "holding_value_cr": 2732.24,
+        "ofs_cash_cr": 25
+      }
+    ],
+    "est_wealth_cr": 2757.24,
+    "ofs_cash_cr": 25,
+    "holding_value_cr": 2732.24,
+    "city": null,
+    "state": "Gujarat",
+    "sectors": [
+      "Stationary"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2023-12-20",
+    "qualifies": true
+  },
+  {
+    "person": "Ketan Mansukhlal Rajani",
+    "companies": [
+      {
+        "company": "DOMS Industries Ltd.",
+        "ticker": "DOMS",
+        "role": "Promoter",
+        "exchange": "NSE",
+        "listing_date": "2023-12-20",
+        "sector": "Stationary",
+        "holding_value_cr": 2732.24,
+        "ofs_cash_cr": 25
+      }
+    ],
+    "est_wealth_cr": 2757.24,
+    "ofs_cash_cr": 25,
+    "holding_value_cr": 2732.24,
+    "city": null,
+    "state": "Gujarat",
+    "sectors": [
+      "Stationary"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2023-12-20",
+    "qualifies": true
+  },
+  {
     "person": "Rishi Das",
     "companies": [
       {
@@ -11436,60 +11571,6 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2025-07-30",
-    "qualifies": true
-  },
-  {
-    "person": "Sanjay Mansukhlal Rajani",
-    "companies": [
-      {
-        "company": "DOMS Industries Ltd.",
-        "ticker": "DOMS",
-        "role": "Promoter",
-        "exchange": "NSE",
-        "listing_date": "2023-12-20",
-        "sector": "Stationary",
-        "holding_value_cr": 1198.09,
-        "ofs_cash_cr": 25
-      }
-    ],
-    "est_wealth_cr": 1223.09,
-    "ofs_cash_cr": 25,
-    "holding_value_cr": 1198.09,
-    "city": null,
-    "state": "Gujarat",
-    "sectors": [
-      "Stationary"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "LOW",
-    "latest_listing_date": "2023-12-20",
-    "qualifies": true
-  },
-  {
-    "person": "Ketan Mansukhlal Rajani",
-    "companies": [
-      {
-        "company": "DOMS Industries Ltd.",
-        "ticker": "DOMS",
-        "role": "Promoter",
-        "exchange": "NSE",
-        "listing_date": "2023-12-20",
-        "sector": "Stationary",
-        "holding_value_cr": 1198.09,
-        "ofs_cash_cr": 25
-      }
-    ],
-    "est_wealth_cr": 1223.09,
-    "ofs_cash_cr": 25,
-    "holding_value_cr": 1198.09,
-    "city": null,
-    "state": "Gujarat",
-    "sectors": [
-      "Stationary"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "LOW",
-    "latest_listing_date": "2023-12-20",
     "qualifies": true
   },
   {
@@ -11772,13 +11853,13 @@
         "exchange": "NSE",
         "listing_date": "2024-08-08",
         "sector": "Civil Construction",
-        "holding_value_cr": 1146.45,
+        "holding_value_cr": 1075.73,
         "ofs_cash_cr": 22.01
       }
     ],
-    "est_wealth_cr": 1168.46,
+    "est_wealth_cr": 1097.74,
     "ofs_cash_cr": 22.01,
-    "holding_value_cr": 1146.45,
+    "holding_value_cr": 1075.73,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -11871,6 +11952,33 @@
     "qualifies": true
   },
   {
+    "person": "Jaiwant Bery",
+    "companies": [
+      {
+        "company": "Barflex Polyfilms Ltd.",
+        "ticker": "BARFLEX",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-20",
+        "sector": "Packaging",
+        "holding_value_cr": 46.72,
+        "ofs_cash_cr": 20.64
+      }
+    ],
+    "est_wealth_cr": 67.36,
+    "ofs_cash_cr": 20.64,
+    "holding_value_cr": 46.72,
+    "city": "Okhla Industrial Area",
+    "state": "New Delhi",
+    "sectors": [
+      "Packaging"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-20",
+    "qualifies": false
+  },
+  {
     "person": "Yash Vardhan Birla",
     "companies": [
       {
@@ -11934,13 +12042,13 @@
         "exchange": "NSE",
         "listing_date": "2024-09-09",
         "sector": "Industrial Products",
-        "holding_value_cr": 185.66,
+        "holding_value_cr": 391.51,
         "ofs_cash_cr": 20.38
       }
     ],
-    "est_wealth_cr": 206.04,
+    "est_wealth_cr": 411.89,
     "ofs_cash_cr": 20.38,
-    "holding_value_cr": 185.66,
+    "holding_value_cr": 391.51,
     "city": "Thane One DIL Complex",
     "state": "Maharashtra",
     "sectors": [
@@ -11988,13 +12096,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-01",
         "sector": "Iron & Steel Products",
-        "holding_value_cr": 896.11,
+        "holding_value_cr": 919.91,
         "ofs_cash_cr": 20
       }
     ],
-    "est_wealth_cr": 916.11,
+    "est_wealth_cr": 939.91,
     "ofs_cash_cr": 20,
-    "holding_value_cr": 896.11,
+    "holding_value_cr": 919.91,
     "city": null,
     "state": "Karnataka",
     "sectors": [
@@ -12015,13 +12123,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-01",
         "sector": "Iron & Steel Products",
-        "holding_value_cr": 896.11,
+        "holding_value_cr": 919.91,
         "ofs_cash_cr": 20
       }
     ],
-    "est_wealth_cr": 916.11,
+    "est_wealth_cr": 939.91,
     "ofs_cash_cr": 20,
-    "holding_value_cr": 896.11,
+    "holding_value_cr": 919.91,
     "city": null,
     "state": "Karnataka",
     "sectors": [
@@ -12042,13 +12150,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-26",
         "sector": "Asset Management Company",
-        "holding_value_cr": 407.84,
+        "holding_value_cr": 316.46,
         "ofs_cash_cr": 20
       }
     ],
-    "est_wealth_cr": 427.84,
+    "est_wealth_cr": 336.46,
     "ofs_cash_cr": 20,
-    "holding_value_cr": 407.84,
+    "holding_value_cr": 316.46,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -12096,13 +12204,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-05",
         "sector": "Industrial Products",
-        "holding_value_cr": 1517.11,
+        "holding_value_cr": 8971.24,
         "ofs_cash_cr": 19.89
       }
     ],
-    "est_wealth_cr": 1537,
+    "est_wealth_cr": 8991.13,
     "ofs_cash_cr": 19.89,
-    "holding_value_cr": 1517.11,
+    "holding_value_cr": 8971.24,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -12123,13 +12231,13 @@
         "exchange": "NSE",
         "listing_date": "2023-03-23",
         "sector": "Granites & Marbles",
-        "holding_value_cr": 217.64,
+        "holding_value_cr": 36.03,
         "ofs_cash_cr": 19.6
       }
     ],
-    "est_wealth_cr": 237.24,
+    "est_wealth_cr": 55.63,
     "ofs_cash_cr": 19.6,
-    "holding_value_cr": 217.64,
+    "holding_value_cr": 36.03,
     "city": null,
     "state": "Rajasthan",
     "sectors": [
@@ -12138,7 +12246,7 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2023-03-23",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Dhanji Raghavji Patel",
@@ -12285,13 +12393,13 @@
         "exchange": "NSE",
         "listing_date": "2026-09-30",
         "sector": "Auto Components & Equipments",
-        "holding_value_cr": 637.4,
+        "holding_value_cr": 570.44,
         "ofs_cash_cr": 18.09
       }
     ],
-    "est_wealth_cr": 655.49,
+    "est_wealth_cr": 588.53,
     "ofs_cash_cr": 18.09,
-    "holding_value_cr": 637.4,
+    "holding_value_cr": 570.44,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -12339,13 +12447,13 @@
         "exchange": "NSE",
         "listing_date": "2024-10-30",
         "sector": "Diversified FMCG",
-        "holding_value_cr": 1140.46,
+        "holding_value_cr": 641.61,
         "ofs_cash_cr": 17.6
       }
     ],
-    "est_wealth_cr": 1158.06,
+    "est_wealth_cr": 659.21,
     "ofs_cash_cr": 17.6,
-    "holding_value_cr": 1140.46,
+    "holding_value_cr": 641.61,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -12393,13 +12501,13 @@
         "exchange": "NSE",
         "listing_date": "2025-12-10",
         "sector": "Aerospace & Defense",
-        "holding_value_cr": 2456.98,
+        "holding_value_cr": 4340.65,
         "ofs_cash_cr": 16.41
       }
     ],
-    "est_wealth_cr": 2473.39,
+    "est_wealth_cr": 4357.06,
     "ofs_cash_cr": 16.41,
-    "holding_value_cr": 2456.98,
+    "holding_value_cr": 4340.65,
     "city": null,
     "state": "Karnataka",
     "sectors": [
@@ -12501,13 +12609,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 16.33
       }
     ],
-    "est_wealth_cr": 98.99,
+    "est_wealth_cr": 101.29,
     "ofs_cash_cr": 16.33,
-    "holding_value_cr": 82.66,
+    "holding_value_cr": 84.96,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -12582,13 +12690,13 @@
         "exchange": "NSE",
         "listing_date": "2026-06-12",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 63.25,
+        "holding_value_cr": 114.55,
         "ofs_cash_cr": 16.24
       }
     ],
-    "est_wealth_cr": 79.49,
+    "est_wealth_cr": 130.79,
     "ofs_cash_cr": 16.24,
-    "holding_value_cr": 63.25,
+    "holding_value_cr": 114.55,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -12609,13 +12717,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-02-06",
         "sector": "Sugar",
-        "holding_value_cr": 227.68,
+        "holding_value_cr": 341.13,
         "ofs_cash_cr": 16.17
       }
     ],
-    "est_wealth_cr": 243.85,
+    "est_wealth_cr": 357.3,
     "ofs_cash_cr": 16.17,
-    "holding_value_cr": 227.68,
+    "holding_value_cr": 341.13,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -12663,13 +12771,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 16.15
       }
     ],
-    "est_wealth_cr": 267.95,
+    "est_wealth_cr": 219.87,
     "ofs_cash_cr": 16.15,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -12690,13 +12798,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 16.15
       }
     ],
-    "est_wealth_cr": 267.95,
+    "est_wealth_cr": 219.87,
     "ofs_cash_cr": 16.15,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -12717,13 +12825,13 @@
         "exchange": "NSE",
         "listing_date": "2023-12-01",
         "sector": "Stationary",
-        "holding_value_cr": 251.8,
+        "holding_value_cr": 203.72,
         "ofs_cash_cr": 16.15
       }
     ],
-    "est_wealth_cr": 267.95,
+    "est_wealth_cr": 219.87,
     "ofs_cash_cr": 16.15,
-    "holding_value_cr": 251.8,
+    "holding_value_cr": 203.72,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -12771,13 +12879,13 @@
         "exchange": "NSE",
         "listing_date": "2023-03-23",
         "sector": "Granites & Marbles",
-        "holding_value_cr": 217.64,
+        "holding_value_cr": 36.03,
         "ofs_cash_cr": 16.1
       }
     ],
-    "est_wealth_cr": 233.74,
+    "est_wealth_cr": 52.13,
     "ofs_cash_cr": 16.1,
-    "holding_value_cr": 217.64,
+    "holding_value_cr": 36.03,
     "city": null,
     "state": "Rajasthan",
     "sectors": [
@@ -12786,7 +12894,7 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2023-03-23",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Suraj Pandey",
@@ -12798,13 +12906,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-10-09",
         "sector": "Transport Related Services",
-        "holding_value_cr": 296.55,
+        "holding_value_cr": 231.95,
         "ofs_cash_cr": 15.71
       }
     ],
-    "est_wealth_cr": 312.26,
+    "est_wealth_cr": 247.66,
     "ofs_cash_cr": 15.71,
-    "holding_value_cr": 296.55,
+    "holding_value_cr": 231.95,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -12933,7 +13041,7 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 4.59
       },
       {
@@ -12943,13 +13051,13 @@
         "exchange": "NSE",
         "listing_date": "2024-01-30",
         "sector": "Household Appliances",
-        "holding_value_cr": 117.73,
+        "holding_value_cr": 76.75,
         "ofs_cash_cr": 10.19
       }
     ],
-    "est_wealth_cr": 215.17,
+    "est_wealth_cr": 176.49,
     "ofs_cash_cr": 14.78,
-    "holding_value_cr": 200.39,
+    "holding_value_cr": 161.71,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -13295,13 +13403,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-08-24",
         "sector": "Other Textile Products",
-        "holding_value_cr": 142.13,
+        "holding_value_cr": 132.01,
         "ofs_cash_cr": 12.62
       }
     ],
-    "est_wealth_cr": 154.75,
+    "est_wealth_cr": 144.63,
     "ofs_cash_cr": 12.62,
-    "holding_value_cr": 142.13,
+    "holding_value_cr": 132.01,
     "city": "Barasat",
     "state": "West Bengal",
     "sectors": [
@@ -13310,7 +13418,7 @@
     "max_pledge_pct": null,
     "confidence": "HIGH",
     "latest_listing_date": "2026-08-24",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Kamini Sunil Mehta",
@@ -13322,13 +13430,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 12.6
       }
     ],
-    "est_wealth_cr": 1250.81,
+    "est_wealth_cr": 2854.41,
     "ofs_cash_cr": 12.6,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -13349,13 +13457,13 @@
         "exchange": "NSE",
         "listing_date": "2026-07-24",
         "sector": "Coal",
-        "holding_value_cr": 514.05,
+        "holding_value_cr": 649.54,
         "ofs_cash_cr": 12.5
       }
     ],
-    "est_wealth_cr": 526.55,
+    "est_wealth_cr": 662.04,
     "ofs_cash_cr": 12.5,
-    "holding_value_cr": 514.05,
+    "holding_value_cr": 649.54,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -13376,13 +13484,13 @@
         "exchange": "NSE",
         "listing_date": "2026-07-24",
         "sector": "Coal",
-        "holding_value_cr": 514.05,
+        "holding_value_cr": 649.54,
         "ofs_cash_cr": 12.5
       }
     ],
-    "est_wealth_cr": 526.55,
+    "est_wealth_cr": 662.04,
     "ofs_cash_cr": 12.5,
-    "holding_value_cr": 514.05,
+    "holding_value_cr": 649.54,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -13403,13 +13511,13 @@
         "exchange": "NSE",
         "listing_date": "2026-07-24",
         "sector": "Coal",
-        "holding_value_cr": 514.05,
+        "holding_value_cr": 649.54,
         "ofs_cash_cr": 12.5
       }
     ],
-    "est_wealth_cr": 526.55,
+    "est_wealth_cr": 662.04,
     "ofs_cash_cr": 12.5,
-    "holding_value_cr": 514.05,
+    "holding_value_cr": 649.54,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -13430,13 +13538,13 @@
         "exchange": "NSE",
         "listing_date": "2026-07-24",
         "sector": "Coal",
-        "holding_value_cr": 514.05,
+        "holding_value_cr": 649.54,
         "ofs_cash_cr": 12.5
       }
     ],
-    "est_wealth_cr": 526.55,
+    "est_wealth_cr": 662.04,
     "ofs_cash_cr": 12.5,
-    "holding_value_cr": 514.05,
+    "holding_value_cr": 649.54,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -13457,13 +13565,13 @@
         "exchange": "NSE",
         "listing_date": "2025-08-05",
         "sector": "Industrial Products",
-        "holding_value_cr": 1517.11,
+        "holding_value_cr": 8971.24,
         "ofs_cash_cr": 12.32
       }
     ],
-    "est_wealth_cr": 1529.43,
+    "est_wealth_cr": 8983.56,
     "ofs_cash_cr": 12.32,
-    "holding_value_cr": 1517.11,
+    "holding_value_cr": 8971.24,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -13646,13 +13754,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-01-28",
         "sector": "Aerospace & Defense",
-        "holding_value_cr": 193.46,
+        "holding_value_cr": 332.31,
         "ofs_cash_cr": 11.33
       }
     ],
-    "est_wealth_cr": 204.79,
+    "est_wealth_cr": 343.64,
     "ofs_cash_cr": 11.33,
-    "holding_value_cr": 193.46,
+    "holding_value_cr": 332.31,
     "city": null,
     "state": "Telangana",
     "sectors": [
@@ -13808,13 +13916,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 11.09
       }
     ],
-    "est_wealth_cr": 1249.3,
+    "est_wealth_cr": 2852.9,
     "ofs_cash_cr": 11.09,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -13835,13 +13943,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-10-07",
         "sector": "Real Estate related services",
-        "holding_value_cr": 150.98,
+        "holding_value_cr": 93.5,
         "ofs_cash_cr": 10.99
       }
     ],
-    "est_wealth_cr": 161.97,
+    "est_wealth_cr": 104.49,
     "ofs_cash_cr": 10.99,
-    "holding_value_cr": 150.98,
+    "holding_value_cr": 93.5,
     "city": "C.S.C. AGCR Enclave",
     "state": "New Delhi",
     "sectors": [
@@ -13850,7 +13958,7 @@
     "max_pledge_pct": null,
     "confidence": "HIGH",
     "latest_listing_date": "2026-10-07",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Preeti Gupta",
@@ -13997,13 +14105,13 @@
         "exchange": "NSE",
         "listing_date": "2024-12-27",
         "sector": "Waste Management",
-        "holding_value_cr": 149.11,
+        "holding_value_cr": 45.02,
         "ofs_cash_cr": 10.56
       }
     ],
-    "est_wealth_cr": 159.67,
+    "est_wealth_cr": 55.58,
     "ofs_cash_cr": 10.56,
-    "holding_value_cr": 149.11,
+    "holding_value_cr": 45.02,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -14012,7 +14120,7 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2024-12-27",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Prerak Goel",
@@ -14024,13 +14132,13 @@
         "exchange": "NSE",
         "listing_date": "2024-12-27",
         "sector": "Waste Management",
-        "holding_value_cr": 149.11,
+        "holding_value_cr": 45.02,
         "ofs_cash_cr": 10.55
       }
     ],
-    "est_wealth_cr": 159.66,
+    "est_wealth_cr": 55.57,
     "ofs_cash_cr": 10.55,
-    "holding_value_cr": 149.11,
+    "holding_value_cr": 45.02,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -14039,7 +14147,7 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2024-12-27",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Dipabahen Niravkumar Mehta",
@@ -14051,13 +14159,13 @@
         "exchange": "NSE",
         "listing_date": "2025-12-15",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1120.42,
+        "holding_value_cr": 2442.72,
         "ofs_cash_cr": 10.39
       }
     ],
-    "est_wealth_cr": 1130.81,
+    "est_wealth_cr": 2453.11,
     "ofs_cash_cr": 10.39,
-    "holding_value_cr": 1120.42,
+    "holding_value_cr": 2442.72,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -14078,13 +14186,13 @@
         "exchange": "NSE",
         "listing_date": "2025-12-15",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1120.42,
+        "holding_value_cr": 2442.72,
         "ofs_cash_cr": 10.39
       }
     ],
-    "est_wealth_cr": 1130.81,
+    "est_wealth_cr": 2453.11,
     "ofs_cash_cr": 10.39,
-    "holding_value_cr": 1120.42,
+    "holding_value_cr": 2442.72,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -14132,13 +14240,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-09-08",
         "sector": "Shipping",
-        "holding_value_cr": 71.57,
+        "holding_value_cr": 25.79,
         "ofs_cash_cr": 10.2
       }
     ],
-    "est_wealth_cr": 81.77,
+    "est_wealth_cr": 35.99,
     "ofs_cash_cr": 10.2,
-    "holding_value_cr": 71.57,
+    "holding_value_cr": 25.79,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -14186,13 +14294,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-01",
         "sector": "Iron & Steel Products",
-        "holding_value_cr": 896.11,
+        "holding_value_cr": 919.91,
         "ofs_cash_cr": 10
       }
     ],
-    "est_wealth_cr": 906.11,
+    "est_wealth_cr": 929.91,
     "ofs_cash_cr": 10,
-    "holding_value_cr": 896.11,
+    "holding_value_cr": 919.91,
     "city": null,
     "state": "Karnataka",
     "sectors": [
@@ -14201,33 +14309,6 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2026-10-01",
-    "qualifies": true
-  },
-  {
-    "person": "Sudesh Jain Jointly Held With Mr.gopal Jain",
-    "companies": [
-      {
-        "company": "Gaja Alternative Asset Management Ltd.",
-        "ticker": "GAJA",
-        "role": "Promoter",
-        "exchange": "NSE",
-        "listing_date": "2026-08-26",
-        "sector": "Asset Management Company",
-        "holding_value_cr": 407.84,
-        "ofs_cash_cr": 10
-      }
-    ],
-    "est_wealth_cr": 417.84,
-    "ofs_cash_cr": 10,
-    "holding_value_cr": 407.84,
-    "city": null,
-    "state": "New Delhi",
-    "sectors": [
-      "Asset Management Company"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "LOW",
-    "latest_listing_date": "2026-08-26",
     "qualifies": true
   },
   {
@@ -14312,6 +14393,33 @@
     "qualifies": true
   },
   {
+    "person": "Sudesh Jain Jointly Held With Mr.gopal Jain",
+    "companies": [
+      {
+        "company": "Gaja Alternative Asset Management Ltd.",
+        "ticker": "GAJA",
+        "role": "Promoter",
+        "exchange": "NSE",
+        "listing_date": "2026-08-26",
+        "sector": "Asset Management Company",
+        "holding_value_cr": 316.46,
+        "ofs_cash_cr": 10
+      }
+    ],
+    "est_wealth_cr": 326.46,
+    "ofs_cash_cr": 10,
+    "holding_value_cr": 316.46,
+    "city": null,
+    "state": "New Delhi",
+    "sectors": [
+      "Asset Management Company"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2026-08-26",
+    "qualifies": true
+  },
+  {
     "person": "Lovlish Garg",
     "companies": [
       {
@@ -14321,13 +14429,13 @@
         "exchange": "NSE",
         "listing_date": "2026-08-19",
         "sector": "Iron & Steel Products",
-        "holding_value_cr": 284.69,
+        "holding_value_cr": 390.17,
         "ofs_cash_cr": 9.98
       }
     ],
-    "est_wealth_cr": 294.67,
+    "est_wealth_cr": 400.15,
     "ofs_cash_cr": 9.98,
-    "holding_value_cr": 284.69,
+    "holding_value_cr": 390.17,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -14429,13 +14537,13 @@
         "exchange": "NSE",
         "listing_date": "2025-02-04",
         "sector": "Hospital",
-        "holding_value_cr": 687.83,
+        "holding_value_cr": 940.71,
         "ofs_cash_cr": 9.7
       }
     ],
-    "est_wealth_cr": 697.53,
+    "est_wealth_cr": 950.41,
     "ofs_cash_cr": 9.7,
-    "holding_value_cr": 687.83,
+    "holding_value_cr": 940.71,
     "city": null,
     "state": "Tamil Nadu",
     "sectors": [
@@ -14510,13 +14618,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-12-12",
         "sector": "Education",
-        "holding_value_cr": 116.38,
+        "holding_value_cr": 146.08,
         "ofs_cash_cr": 9.05
       }
     ],
-    "est_wealth_cr": 125.43,
+    "est_wealth_cr": 155.13,
     "ofs_cash_cr": 9.05,
-    "holding_value_cr": 116.38,
+    "holding_value_cr": 146.08,
     "city": "Begampur",
     "state": "Haryana",
     "sectors": [
@@ -14525,7 +14633,7 @@
     "max_pledge_pct": null,
     "confidence": "HIGH",
     "latest_listing_date": "2025-12-12",
-    "qualifies": false
+    "qualifies": true
   },
   {
     "person": "Rajjat Kumar Bothra",
@@ -14537,13 +14645,13 @@
         "exchange": "NSE",
         "listing_date": "2024-01-30",
         "sector": "Household Appliances",
-        "holding_value_cr": 117.73,
+        "holding_value_cr": 76.75,
         "ofs_cash_cr": 8.73
       }
     ],
-    "est_wealth_cr": 126.46,
+    "est_wealth_cr": 85.48,
     "ofs_cash_cr": 8.73,
-    "holding_value_cr": 117.73,
+    "holding_value_cr": 76.75,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -14552,6 +14660,33 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2024-01-30",
+    "qualifies": false
+  },
+  {
+    "person": "Vipul Gupta",
+    "companies": [
+      {
+        "company": "CapitalNumbers Infotech Ltd.",
+        "ticker": "CNINFOTECH",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2025-01-27",
+        "sector": "Computers - Software & Consulting",
+        "holding_value_cr": 36.77,
+        "ofs_cash_cr": 8.52
+      }
+    ],
+    "est_wealth_cr": 45.29,
+    "ofs_cash_cr": 8.52,
+    "holding_value_cr": 36.77,
+    "city": "East Tower",
+    "state": "West Bengal",
+    "sectors": [
+      "Computers - Software & Consulting"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-27",
     "qualifies": false
   },
   {
@@ -14834,13 +14969,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-07-14",
         "sector": "Other Food Products",
-        "holding_value_cr": 109.94,
+        "holding_value_cr": 90.88,
         "ofs_cash_cr": 7.8
       }
     ],
-    "est_wealth_cr": 117.74,
+    "est_wealth_cr": 98.68,
     "ofs_cash_cr": 7.8,
-    "holding_value_cr": 109.94,
+    "holding_value_cr": 90.88,
     "city": "K.L.Accolade",
     "state": "Maharashtra",
     "sectors": [
@@ -14861,13 +14996,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-07-14",
         "sector": "Other Food Products",
-        "holding_value_cr": 109.94,
+        "holding_value_cr": 90.88,
         "ofs_cash_cr": 7.8
       }
     ],
-    "est_wealth_cr": 117.74,
+    "est_wealth_cr": 98.68,
     "ofs_cash_cr": 7.8,
-    "holding_value_cr": 109.94,
+    "holding_value_cr": 90.88,
     "city": "K.L.Accolade",
     "state": "Maharashtra",
     "sectors": [
@@ -14876,6 +15011,33 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2025-07-14",
+    "qualifies": false
+  },
+  {
+    "person": "Krishnan Sudarshan",
+    "companies": [
+      {
+        "company": "EMA Partners India Ltd.",
+        "ticker": "EMAIN",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-24",
+        "sector": "Diversified Commercial Services",
+        "holding_value_cr": 60.79,
+        "ofs_cash_cr": 7.77
+      }
+    ],
+    "est_wealth_cr": 68.56,
+    "ofs_cash_cr": 7.77,
+    "holding_value_cr": 60.79,
+    "city": "Western Express Highway",
+    "state": "Maharashtra",
+    "sectors": [
+      "Diversified Commercial Services"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-24",
     "qualifies": false
   },
   {
@@ -14942,13 +15104,13 @@
         "exchange": "NSE",
         "listing_date": "2024-11-29",
         "sector": "Water Supply & Management",
-        "holding_value_cr": 454.75,
+        "holding_value_cr": 509.34,
         "ofs_cash_cr": 7.4
       }
     ],
-    "est_wealth_cr": 462.15,
+    "est_wealth_cr": 516.74,
     "ofs_cash_cr": 7.4,
-    "holding_value_cr": 454.75,
+    "holding_value_cr": 509.34,
     "city": "RG Metro Arcade",
     "state": "New Delhi",
     "sectors": [
@@ -14969,13 +15131,13 @@
         "exchange": "NSE",
         "listing_date": "2024-11-29",
         "sector": "Water Supply & Management",
-        "holding_value_cr": 454.75,
+        "holding_value_cr": 509.34,
         "ofs_cash_cr": 7.4
       }
     ],
-    "est_wealth_cr": 462.15,
+    "est_wealth_cr": 516.74,
     "ofs_cash_cr": 7.4,
-    "holding_value_cr": 454.75,
+    "holding_value_cr": 509.34,
     "city": "RG Metro Arcade",
     "state": "New Delhi",
     "sectors": [
@@ -15077,13 +15239,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-10-08",
         "sector": "IT Enabled Services",
-        "holding_value_cr": 143.09,
+        "holding_value_cr": 131.45,
         "ofs_cash_cr": 7.06
       }
     ],
-    "est_wealth_cr": 150.15,
+    "est_wealth_cr": 138.51,
     "ofs_cash_cr": 7.06,
-    "holding_value_cr": 143.09,
+    "holding_value_cr": 131.45,
     "city": "DLH Park",
     "state": "Maharashtra",
     "sectors": [
@@ -15092,7 +15254,7 @@
     "max_pledge_pct": null,
     "confidence": "HIGH",
     "latest_listing_date": "2026-10-08",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Izhar Ahmad",
@@ -15131,13 +15293,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-05",
         "sector": "Iron & Steel Products",
-        "holding_value_cr": 277.58,
+        "holding_value_cr": 284.1,
         "ofs_cash_cr": 6.95
       }
     ],
-    "est_wealth_cr": 284.53,
+    "est_wealth_cr": 291.05,
     "ofs_cash_cr": 6.95,
-    "holding_value_cr": 277.58,
+    "holding_value_cr": 284.1,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -15158,13 +15320,13 @@
         "exchange": "NSE",
         "listing_date": "2026-10-05",
         "sector": "Iron & Steel Products",
-        "holding_value_cr": 277.58,
+        "holding_value_cr": 284.1,
         "ofs_cash_cr": 6.95
       }
     ],
-    "est_wealth_cr": 284.53,
+    "est_wealth_cr": 291.05,
     "ofs_cash_cr": 6.95,
-    "holding_value_cr": 277.58,
+    "holding_value_cr": 284.1,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -15185,13 +15347,13 @@
         "exchange": "NSE",
         "listing_date": "2026-06-12",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 63.25,
+        "holding_value_cr": 114.55,
         "ofs_cash_cr": 6.91
       }
     ],
-    "est_wealth_cr": 70.16,
+    "est_wealth_cr": 121.46,
     "ofs_cash_cr": 6.91,
-    "holding_value_cr": 63.25,
+    "holding_value_cr": 114.55,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -15212,13 +15374,13 @@
         "exchange": "NSE",
         "listing_date": "2026-06-12",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 63.25,
+        "holding_value_cr": 114.55,
         "ofs_cash_cr": 6.87
       }
     ],
-    "est_wealth_cr": 70.12,
+    "est_wealth_cr": 121.42,
     "ofs_cash_cr": 6.87,
-    "holding_value_cr": 63.25,
+    "holding_value_cr": 114.55,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -15320,13 +15482,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 6.5
       }
     ],
-    "est_wealth_cr": 1244.71,
+    "est_wealth_cr": 2848.31,
     "ofs_cash_cr": 6.5,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -15374,13 +15536,13 @@
         "exchange": "NSE",
         "listing_date": "2024-12-27",
         "sector": "Waste Management",
-        "holding_value_cr": 149.11,
+        "holding_value_cr": 45.02,
         "ofs_cash_cr": 6.48
       }
     ],
-    "est_wealth_cr": 155.59,
+    "est_wealth_cr": 51.5,
     "ofs_cash_cr": 6.48,
-    "holding_value_cr": 149.11,
+    "holding_value_cr": 45.02,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -15389,7 +15551,34 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2024-12-27",
-    "qualifies": true
+    "qualifies": false
+  },
+  {
+    "person": "Nomita Bery",
+    "companies": [
+      {
+        "company": "Barflex Polyfilms Ltd.",
+        "ticker": "BARFLEX",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-20",
+        "sector": "Packaging",
+        "holding_value_cr": 46.72,
+        "ofs_cash_cr": 6.45
+      }
+    ],
+    "est_wealth_cr": 53.17,
+    "ofs_cash_cr": 6.45,
+    "holding_value_cr": 46.72,
+    "city": "Okhla Industrial Area",
+    "state": "New Delhi",
+    "sectors": [
+      "Packaging"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-20",
+    "qualifies": false
   },
   {
     "person": "Navin Kumar Agarwal",
@@ -15806,13 +15995,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 5.91
       }
     ],
-    "est_wealth_cr": 30.73,
+    "est_wealth_cr": 65.29,
     "ofs_cash_cr": 5.91,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -15878,6 +16067,33 @@
     "qualifies": false
   },
   {
+    "person": "Appuorv K.sinha",
+    "companies": [
+      {
+        "company": "Exato Technologies Ltd.",
+        "ticker": "EXATO",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2025-12-05",
+        "sector": "IT Enabled Services",
+        "holding_value_cr": 322.6,
+        "ofs_cash_cr": 5.6
+      }
+    ],
+    "est_wealth_cr": 328.2,
+    "ofs_cash_cr": 5.6,
+    "holding_value_cr": 322.6,
+    "city": null,
+    "state": "Uttar Pradesh",
+    "sectors": [
+      "IT Enabled Services"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "HIGH",
+    "latest_listing_date": "2025-12-05",
+    "qualifies": true
+  },
+  {
     "person": "Tushar Dulhani",
     "companies": [
       {
@@ -15932,33 +16148,6 @@
     "qualifies": false
   },
   {
-    "person": "Appuorv K.sinha",
-    "companies": [
-      {
-        "company": "Exato Technologies Ltd.",
-        "ticker": "EXATO",
-        "role": "Promoter",
-        "exchange": "BSE SME",
-        "listing_date": "2025-12-05",
-        "sector": "IT Enabled Services",
-        "holding_value_cr": 77.13,
-        "ofs_cash_cr": 5.6
-      }
-    ],
-    "est_wealth_cr": 82.73,
-    "ofs_cash_cr": 5.6,
-    "holding_value_cr": 77.13,
-    "city": null,
-    "state": "Uttar Pradesh",
-    "sectors": [
-      "IT Enabled Services"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "HIGH",
-    "latest_listing_date": "2025-12-05",
-    "qualifies": false
-  },
-  {
     "person": "Purnima Mukesh Thakkar",
     "companies": [
       {
@@ -15968,13 +16157,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-10-06",
         "sector": "Trading - Chemicals",
-        "holding_value_cr": 69.33,
+        "holding_value_cr": 71.56,
         "ofs_cash_cr": 5.6
       }
     ],
-    "est_wealth_cr": 74.93,
+    "est_wealth_cr": 77.16,
     "ofs_cash_cr": 5.6,
-    "holding_value_cr": 69.33,
+    "holding_value_cr": 71.56,
     "city": "DLH Park",
     "state": "Maharashtra",
     "sectors": [
@@ -16238,13 +16427,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 5.21
       }
     ],
-    "est_wealth_cr": 1243.42,
+    "est_wealth_cr": 2847.02,
     "ofs_cash_cr": 5.21,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -16400,13 +16589,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 5.1
       }
     ],
-    "est_wealth_cr": 87.76,
+    "est_wealth_cr": 90.06,
     "ofs_cash_cr": 5.1,
-    "holding_value_cr": 82.66,
+    "holding_value_cr": 84.96,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -16526,60 +16715,6 @@
     "qualifies": false
   },
   {
-    "person": "Bhavika Gandhi",
-    "companies": [
-      {
-        "company": "Amwill Health Care Ltd.",
-        "ticker": "AMWILL",
-        "role": "Promoter",
-        "exchange": "BSE SME",
-        "listing_date": "2025-02-12",
-        "sector": "Pharmaceuticals",
-        "holding_value_cr": 39.22,
-        "ofs_cash_cr": 5.05
-      }
-    ],
-    "est_wealth_cr": 44.27,
-    "ofs_cash_cr": 5.05,
-    "holding_value_cr": 39.22,
-    "city": null,
-    "state": "Karnataka",
-    "sectors": [
-      "Pharmaceuticals"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "LOW",
-    "latest_listing_date": "2025-02-12",
-    "qualifies": false
-  },
-  {
-    "person": "Isha Gandhi",
-    "companies": [
-      {
-        "company": "Amwill Health Care Ltd.",
-        "ticker": "AMWILL",
-        "role": "Promoter",
-        "exchange": "BSE SME",
-        "listing_date": "2025-02-12",
-        "sector": "Pharmaceuticals",
-        "holding_value_cr": 39.22,
-        "ofs_cash_cr": 5.05
-      }
-    ],
-    "est_wealth_cr": 44.27,
-    "ofs_cash_cr": 5.05,
-    "holding_value_cr": 39.22,
-    "city": null,
-    "state": "Karnataka",
-    "sectors": [
-      "Pharmaceuticals"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "LOW",
-    "latest_listing_date": "2025-02-12",
-    "qualifies": false
-  },
-  {
     "person": "Vineet Kumar Gupta",
     "companies": [
       {
@@ -16589,13 +16724,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-10-05",
         "sector": "IT Enabled Services",
-        "holding_value_cr": 114.56,
+        "holding_value_cr": 170.75,
         "ofs_cash_cr": 5.04
       }
     ],
-    "est_wealth_cr": 119.6,
+    "est_wealth_cr": 175.79,
     "ofs_cash_cr": 5.04,
-    "holding_value_cr": 114.56,
+    "holding_value_cr": 170.75,
     "city": "Swami Swarupananda Sarani",
     "state": "West Bengal",
     "sectors": [
@@ -16604,7 +16739,7 @@
     "max_pledge_pct": null,
     "confidence": "HIGH",
     "latest_listing_date": "2026-10-05",
-    "qualifies": false
+    "qualifies": true
   },
   {
     "person": "Hero Cycles Ltd.",
@@ -16616,13 +16751,13 @@
         "exchange": "NSE",
         "listing_date": "2026-09-23",
         "sector": "Auto Components & Equipments",
-        "holding_value_cr": 1704.38,
+        "holding_value_cr": 1657.25,
         "ofs_cash_cr": 5
       }
     ],
-    "est_wealth_cr": 1709.38,
+    "est_wealth_cr": 1662.25,
     "ofs_cash_cr": 5,
-    "holding_value_cr": 1704.38,
+    "holding_value_cr": 1657.25,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -16697,13 +16832,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 4.9
       }
     ],
-    "est_wealth_cr": 87.56,
+    "est_wealth_cr": 89.86,
     "ofs_cash_cr": 4.9,
-    "holding_value_cr": 82.66,
+    "holding_value_cr": 84.96,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -16967,13 +17102,13 @@
         "exchange": "NSE",
         "listing_date": "2025-09-29",
         "sector": "Packaged Foods",
-        "holding_value_cr": 416.85,
+        "holding_value_cr": 233.76,
         "ofs_cash_cr": 4.68
       }
     ],
-    "est_wealth_cr": 421.53,
+    "est_wealth_cr": 238.44,
     "ofs_cash_cr": 4.68,
-    "holding_value_cr": 416.85,
+    "holding_value_cr": 233.76,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -17048,13 +17183,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-10-03",
         "sector": "Medical Equipment & Supplies",
-        "holding_value_cr": 106.47,
+        "holding_value_cr": 79.65,
         "ofs_cash_cr": 4.51
       }
     ],
-    "est_wealth_cr": 110.98,
+    "est_wealth_cr": 84.16,
     "ofs_cash_cr": 4.51,
-    "holding_value_cr": 106.47,
+    "holding_value_cr": 79.65,
     "city": "Vasundhara Enclave",
     "state": "New Delhi",
     "sectors": [
@@ -17063,6 +17198,33 @@
     "max_pledge_pct": null,
     "confidence": "HIGH",
     "latest_listing_date": "2025-10-03",
+    "qualifies": false
+  },
+  {
+    "person": "Ranjani Agarwal",
+    "companies": [
+      {
+        "company": "A J Packaging Ltd.",
+        "ticker": null,
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2026-12-03",
+        "sector": "Packaging",
+        "holding_value_cr": 124.93,
+        "ofs_cash_cr": 4.5
+      }
+    ],
+    "est_wealth_cr": 129.43,
+    "ofs_cash_cr": 4.5,
+    "holding_value_cr": 124.93,
+    "city": "Gandhinagar",
+    "state": "Telangana",
+    "sectors": [
+      "Packaging"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "HIGH",
+    "latest_listing_date": "2026-12-03",
     "qualifies": false
   },
   {
@@ -17117,33 +17279,6 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2026-06-08",
-    "qualifies": false
-  },
-  {
-    "person": "Dillip Kumar Das",
-    "companies": [
-      {
-        "company": "Galaxy Medicare Ltd.",
-        "ticker": "GML",
-        "role": "Promoter",
-        "exchange": "NSE SME",
-        "listing_date": "2025-09-17",
-        "sector": "Medical Equipment & Supplies",
-        "holding_value_cr": 59.34,
-        "ofs_cash_cr": 4.45
-      }
-    ],
-    "est_wealth_cr": 63.79,
-    "ofs_cash_cr": 4.45,
-    "holding_value_cr": 59.34,
-    "city": "Mancheswar Industrial Estate",
-    "state": "Odisha",
-    "sectors": [
-      "Medical Equipment & Supplies"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "HIGH",
-    "latest_listing_date": "2025-09-17",
     "qualifies": false
   },
   {
@@ -17264,13 +17399,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-03-07",
         "sector": "Fertilizers",
-        "holding_value_cr": 58.17,
+        "holding_value_cr": 120.58,
         "ofs_cash_cr": 4.26
       }
     ],
-    "est_wealth_cr": 62.43,
+    "est_wealth_cr": 124.84,
     "ofs_cash_cr": 4.26,
-    "holding_value_cr": 58.17,
+    "holding_value_cr": 120.58,
     "city": "Usha Ganj Jaora Compound",
     "state": "Madhya Pradesh",
     "sectors": [
@@ -17291,13 +17426,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-03-07",
         "sector": "Fertilizers",
-        "holding_value_cr": 58.17,
+        "holding_value_cr": 120.58,
         "ofs_cash_cr": 4.26
       }
     ],
-    "est_wealth_cr": 62.43,
+    "est_wealth_cr": 124.84,
     "ofs_cash_cr": 4.26,
-    "holding_value_cr": 58.17,
+    "holding_value_cr": 120.58,
     "city": "Usha Ganj Jaora Compound",
     "state": "Madhya Pradesh",
     "sectors": [
@@ -17345,13 +17480,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-10-06",
         "sector": "Trading - Chemicals",
-        "holding_value_cr": 69.33,
+        "holding_value_cr": 71.56,
         "ofs_cash_cr": 4.2
       }
     ],
-    "est_wealth_cr": 73.53,
+    "est_wealth_cr": 75.76,
     "ofs_cash_cr": 4.2,
-    "holding_value_cr": 69.33,
+    "holding_value_cr": 71.56,
     "city": "DLH Park",
     "state": "Maharashtra",
     "sectors": [
@@ -17372,13 +17507,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-10-06",
         "sector": "Trading - Chemicals",
-        "holding_value_cr": 69.33,
+        "holding_value_cr": 71.56,
         "ofs_cash_cr": 4.2
       }
     ],
-    "est_wealth_cr": 73.53,
+    "est_wealth_cr": 75.76,
     "ofs_cash_cr": 4.2,
-    "holding_value_cr": 69.33,
+    "holding_value_cr": 71.56,
     "city": "DLH Park",
     "state": "Maharashtra",
     "sectors": [
@@ -17417,6 +17552,33 @@
     "qualifies": false
   },
   {
+    "person": "Ankit Agarwal",
+    "companies": [
+      {
+        "company": "Delta Autocorp Ltd.",
+        "ticker": "DELTIC",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-14",
+        "sector": "2/3 Wheelers",
+        "holding_value_cr": 42.53,
+        "ofs_cash_cr": 4.06
+      }
+    ],
+    "est_wealth_cr": 46.59,
+    "ofs_cash_cr": 4.06,
+    "holding_value_cr": 42.53,
+    "city": "Pithakiarypost-Rupnarayanpur",
+    "state": "West Bengal",
+    "sectors": [
+      "2/3 Wheelers"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "HIGH",
+    "latest_listing_date": "2025-01-14",
+    "qualifies": false
+  },
+  {
     "person": "Sunil Rajanikant Mehta",
     "companies": [
       {
@@ -17426,13 +17588,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 4.03
       }
     ],
-    "est_wealth_cr": 1242.24,
+    "est_wealth_cr": 2845.84,
     "ofs_cash_cr": 4.03,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -17453,13 +17615,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 4.03
       }
     ],
-    "est_wealth_cr": 1242.24,
+    "est_wealth_cr": 2845.84,
     "ofs_cash_cr": 4.03,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -17534,13 +17696,13 @@
         "exchange": "NSE",
         "listing_date": "2024-10-28",
         "sector": "Civil Construction",
-        "holding_value_cr": 342.78,
+        "holding_value_cr": 100.73,
         "ofs_cash_cr": 3.86
       }
     ],
-    "est_wealth_cr": 346.64,
+    "est_wealth_cr": 104.59,
     "ofs_cash_cr": 3.86,
-    "holding_value_cr": 342.78,
+    "holding_value_cr": 100.73,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -17549,7 +17711,7 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2024-10-28",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Pushpaben Mansukhbhai Bhuva",
@@ -17691,13 +17853,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-03-27",
         "sector": "Hotels & Resorts",
-        "holding_value_cr": 154.45,
+        "holding_value_cr": 136.78,
         "ofs_cash_cr": 3.72
       }
     ],
-    "est_wealth_cr": 158.17,
+    "est_wealth_cr": 140.5,
     "ofs_cash_cr": 3.72,
-    "holding_value_cr": 154.45,
+    "holding_value_cr": 136.78,
     "city": "Veeralapakkam",
     "state": "Tamil Nadu",
     "sectors": [
@@ -17706,7 +17868,7 @@
     "max_pledge_pct": null,
     "confidence": "HIGH",
     "latest_listing_date": "2025-03-27",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Kamalakkannan Govindaraj",
@@ -17772,13 +17934,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-10-07",
         "sector": "Seafood",
-        "holding_value_cr": 54.2,
+        "holding_value_cr": 51.61,
         "ofs_cash_cr": 3.65
       }
     ],
-    "est_wealth_cr": 57.85,
+    "est_wealth_cr": 55.26,
     "ofs_cash_cr": 3.65,
-    "holding_value_cr": 54.2,
+    "holding_value_cr": 51.61,
     "city": "Eluru District",
     "state": "Andhra Pradesh",
     "sectors": [
@@ -17787,60 +17949,6 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2026-10-07",
-    "qualifies": false
-  },
-  {
-    "person": "Jenish Parshottambhai Khunt",
-    "companies": [
-      {
-        "company": "Astron Multigrain Ltd.",
-        "ticker": "ASTRONMULT",
-        "role": "Promoter",
-        "exchange": "BSE SME",
-        "listing_date": "2025-12-08",
-        "sector": "Packaged Foods",
-        "holding_value_cr": 35.79,
-        "ofs_cash_cr": 3.65
-      }
-    ],
-    "est_wealth_cr": 39.44,
-    "ofs_cash_cr": 3.65,
-    "holding_value_cr": 35.79,
-    "city": "Chordi",
-    "state": "Gujarat",
-    "sectors": [
-      "Packaged Foods"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "HIGH",
-    "latest_listing_date": "2025-12-08",
-    "qualifies": false
-  },
-  {
-    "person": "Rekha Shukla",
-    "companies": [
-      {
-        "company": "Globtier Infotech Ltd.",
-        "ticker": "GLOBTIER",
-        "role": "Promoter",
-        "exchange": "BSE SME",
-        "listing_date": "2025-09-02",
-        "sector": "IT Enabled Services",
-        "holding_value_cr": 77.72,
-        "ofs_cash_cr": 3.61
-      }
-    ],
-    "est_wealth_cr": 81.33,
-    "ofs_cash_cr": 3.61,
-    "holding_value_cr": 77.72,
-    "city": "Gautam Buddha Nagar",
-    "state": "Uttar Pradesh",
-    "sectors": [
-      "IT Enabled Services"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "HIGH",
-    "latest_listing_date": "2025-09-02",
     "qualifies": false
   },
   {
@@ -17907,13 +18015,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-09-30",
         "sector": "Packaging",
-        "holding_value_cr": 53.21,
+        "holding_value_cr": 64.8,
         "ofs_cash_cr": 3.53
       }
     ],
-    "est_wealth_cr": 56.74,
+    "est_wealth_cr": 68.33,
     "ofs_cash_cr": 3.53,
-    "holding_value_cr": 53.21,
+    "holding_value_cr": 64.8,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -17934,13 +18042,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-09-30",
         "sector": "Packaging",
-        "holding_value_cr": 53.21,
+        "holding_value_cr": 64.8,
         "ofs_cash_cr": 3.53
       }
     ],
-    "est_wealth_cr": 56.74,
+    "est_wealth_cr": 68.33,
     "ofs_cash_cr": 3.53,
-    "holding_value_cr": 53.21,
+    "holding_value_cr": 64.8,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -18033,33 +18141,6 @@
     "qualifies": true
   },
   {
-    "person": "Shivali Agrawal",
-    "companies": [
-      {
-        "company": "Arunaya Organics Ltd.",
-        "ticker": "ARUNAYA",
-        "role": "Promoter",
-        "exchange": "NSE SME",
-        "listing_date": "2025-05-07",
-        "sector": "Dyes And Pigments",
-        "holding_value_cr": 61.84,
-        "ofs_cash_cr": 3.48
-      }
-    ],
-    "est_wealth_cr": 65.32,
-    "ofs_cash_cr": 3.48,
-    "holding_value_cr": 61.84,
-    "city": "Naroda",
-    "state": "Gujarat",
-    "sectors": [
-      "Dyes And Pigments"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "HIGH",
-    "latest_listing_date": "2025-05-07",
-    "qualifies": false
-  },
-  {
     "person": "Prathamesh Shantaram Pusalkar",
     "companies": [
       {
@@ -18096,13 +18177,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-11-06",
         "sector": "Industrial Products",
-        "holding_value_cr": 24.66,
+        "holding_value_cr": 24.12,
         "ofs_cash_cr": 3.42
       }
     ],
-    "est_wealth_cr": 28.08,
+    "est_wealth_cr": 27.54,
     "ofs_cash_cr": 3.42,
-    "holding_value_cr": 24.66,
+    "holding_value_cr": 24.12,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -18123,13 +18204,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 3.39
       }
     ],
-    "est_wealth_cr": 86.05,
+    "est_wealth_cr": 88.35,
     "ofs_cash_cr": 3.39,
-    "holding_value_cr": 82.66,
+    "holding_value_cr": 84.96,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -18150,13 +18231,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 3.39
       }
     ],
-    "est_wealth_cr": 86.05,
+    "est_wealth_cr": 88.35,
     "ofs_cash_cr": 3.39,
-    "holding_value_cr": 82.66,
+    "holding_value_cr": 84.96,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -18177,13 +18258,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 3.39
       }
     ],
-    "est_wealth_cr": 86.05,
+    "est_wealth_cr": 88.35,
     "ofs_cash_cr": 3.39,
-    "holding_value_cr": 82.66,
+    "holding_value_cr": 84.96,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -18204,13 +18285,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 3.37
       }
     ],
-    "est_wealth_cr": 28.19,
+    "est_wealth_cr": 62.75,
     "ofs_cash_cr": 3.37,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -18312,13 +18393,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-10-07",
         "sector": "Seafood",
-        "holding_value_cr": 54.2,
+        "holding_value_cr": 51.61,
         "ofs_cash_cr": 3.23
       }
     ],
-    "est_wealth_cr": 57.43,
+    "est_wealth_cr": 54.84,
     "ofs_cash_cr": 3.23,
-    "holding_value_cr": 54.2,
+    "holding_value_cr": 51.61,
     "city": "Eluru District",
     "state": "Andhra Pradesh",
     "sectors": [
@@ -18327,33 +18408,6 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2026-10-07",
-    "qualifies": false
-  },
-  {
-    "person": "Manish Bajoria",
-    "companies": [
-      {
-        "company": "ARC Insulation & Insulators Ltd.",
-        "ticker": "ARCIIL",
-        "role": "Promoter",
-        "exchange": "NSE SME",
-        "listing_date": "2025-08-29",
-        "sector": "Other Industrial Products",
-        "holding_value_cr": 82.52,
-        "ofs_cash_cr": 3.13
-      }
-    ],
-    "est_wealth_cr": 85.65,
-    "ofs_cash_cr": 3.13,
-    "holding_value_cr": 82.52,
-    "city": null,
-    "state": "West Bengal",
-    "sectors": [
-      "Other Industrial Products"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "HIGH",
-    "latest_listing_date": "2025-08-29",
     "qualifies": false
   },
   {
@@ -18366,13 +18420,13 @@
         "exchange": "NSE",
         "listing_date": "2025-09-26",
         "sector": "Civil Construction",
-        "holding_value_cr": 1220.14,
+        "holding_value_cr": 753.93,
         "ofs_cash_cr": 3.06
       }
     ],
-    "est_wealth_cr": 1223.2,
+    "est_wealth_cr": 756.99,
     "ofs_cash_cr": 3.06,
-    "holding_value_cr": 1220.14,
+    "holding_value_cr": 753.93,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -18393,13 +18447,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 3.02
       }
     ],
-    "est_wealth_cr": 1241.23,
+    "est_wealth_cr": 2844.83,
     "ofs_cash_cr": 3.02,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -18555,13 +18609,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 2.86
       }
     ],
-    "est_wealth_cr": 27.68,
+    "est_wealth_cr": 62.24,
     "ofs_cash_cr": 2.86,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -18652,33 +18706,6 @@
     "confidence": "LOW",
     "latest_listing_date": "2025-01-13",
     "qualifies": true
-  },
-  {
-    "person": "Kalpesh Gordhanbhai Goti",
-    "companies": [
-      {
-        "company": "Greenleaf Envirotech Ltd.",
-        "ticker": "GREENLEAF",
-        "role": "Promoter",
-        "exchange": "NSE SME",
-        "listing_date": "2025-10-09",
-        "sector": "Waste Management",
-        "holding_value_cr": 23.94,
-        "ofs_cash_cr": 2.72
-      }
-    ],
-    "est_wealth_cr": 26.66,
-    "ofs_cash_cr": 2.72,
-    "holding_value_cr": 23.94,
-    "city": "Kankavati Complex",
-    "state": "Gujarat",
-    "sectors": [
-      "Waste Management"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "LOW",
-    "latest_listing_date": "2025-10-09",
-    "qualifies": false
   },
   {
     "person": "Hemalbhai Babubhai Borsadiya",
@@ -18798,13 +18825,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-08-07",
         "sector": "Advertising & Media Agencies",
-        "holding_value_cr": 131.29,
+        "holding_value_cr": 97.86,
         "ofs_cash_cr": 2.69
       }
     ],
-    "est_wealth_cr": 133.98,
+    "est_wealth_cr": 100.55,
     "ofs_cash_cr": 2.69,
-    "holding_value_cr": 131.29,
+    "holding_value_cr": 97.86,
     "city": null,
     "state": "Chandigarh",
     "sectors": [
@@ -18960,13 +18987,13 @@
         "exchange": "NSE",
         "listing_date": "2024-09-09",
         "sector": "Industrial Products",
-        "holding_value_cr": 185.66,
+        "holding_value_cr": 391.51,
         "ofs_cash_cr": 2.65
       }
     ],
-    "est_wealth_cr": 188.31,
+    "est_wealth_cr": 394.16,
     "ofs_cash_cr": 2.65,
-    "holding_value_cr": 185.66,
+    "holding_value_cr": 391.51,
     "city": "Thane One DIL Complex",
     "state": "Maharashtra",
     "sectors": [
@@ -19014,13 +19041,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-05-29",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 59.17,
+        "holding_value_cr": 70.07,
         "ofs_cash_cr": 2.62
       }
     ],
-    "est_wealth_cr": 61.79,
+    "est_wealth_cr": 72.69,
     "ofs_cash_cr": 2.62,
-    "holding_value_cr": 59.17,
+    "holding_value_cr": 70.07,
     "city": null,
     "state": "Madhya Pradesh",
     "sectors": [
@@ -19041,13 +19068,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-05-29",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 59.17,
+        "holding_value_cr": 70.07,
         "ofs_cash_cr": 2.62
       }
     ],
-    "est_wealth_cr": 61.79,
+    "est_wealth_cr": 72.69,
     "ofs_cash_cr": 2.62,
-    "holding_value_cr": 59.17,
+    "holding_value_cr": 70.07,
     "city": null,
     "state": "Madhya Pradesh",
     "sectors": [
@@ -19230,13 +19257,13 @@
         "exchange": "NSE",
         "listing_date": "2025-10-01",
         "sector": "Industrial Products",
-        "holding_value_cr": 82.66,
+        "holding_value_cr": 84.96,
         "ofs_cash_cr": 2.47
       }
     ],
-    "est_wealth_cr": 85.13,
+    "est_wealth_cr": 87.43,
     "ofs_cash_cr": 2.47,
-    "holding_value_cr": 82.66,
+    "holding_value_cr": 84.96,
     "city": null,
     "state": "Uttar Pradesh",
     "sectors": [
@@ -19284,13 +19311,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-09-30",
         "sector": "Packaging",
-        "holding_value_cr": 53.21,
+        "holding_value_cr": 64.8,
         "ofs_cash_cr": 2.33
       }
     ],
-    "est_wealth_cr": 55.54,
+    "est_wealth_cr": 67.13,
     "ofs_cash_cr": 2.33,
-    "holding_value_cr": 53.21,
+    "holding_value_cr": 64.8,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -19311,13 +19338,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-09-30",
         "sector": "Packaging",
-        "holding_value_cr": 53.21,
+        "holding_value_cr": 64.8,
         "ofs_cash_cr": 2.33
       }
     ],
-    "est_wealth_cr": 55.54,
+    "est_wealth_cr": 67.13,
     "ofs_cash_cr": 2.33,
-    "holding_value_cr": 53.21,
+    "holding_value_cr": 64.8,
     "city": null,
     "state": "West Bengal",
     "sectors": [
@@ -19446,13 +19473,13 @@
         "exchange": "NSE",
         "listing_date": "2024-12-27",
         "sector": "Waste Management",
-        "holding_value_cr": 149.11,
+        "holding_value_cr": 45.02,
         "ofs_cash_cr": 2.21
       }
     ],
-    "est_wealth_cr": 151.32,
+    "est_wealth_cr": 47.23,
     "ofs_cash_cr": 2.21,
-    "holding_value_cr": 149.11,
+    "holding_value_cr": 45.02,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -19461,7 +19488,7 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2024-12-27",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Santosh Ajay Kumar Mittal",
@@ -19554,13 +19581,13 @@
         "exchange": "NSE",
         "listing_date": "2024-12-27",
         "sector": "Waste Management",
-        "holding_value_cr": 149.11,
+        "holding_value_cr": 45.02,
         "ofs_cash_cr": 2.07
       }
     ],
-    "est_wealth_cr": 151.18,
+    "est_wealth_cr": 47.09,
     "ofs_cash_cr": 2.07,
-    "holding_value_cr": 149.11,
+    "holding_value_cr": 45.02,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -19569,7 +19596,7 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2024-12-27",
-    "qualifies": true
+    "qualifies": false
   },
   {
     "person": "Aarti Prathamesh Pusalkar",
@@ -20175,13 +20202,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-08-12",
         "sector": "Other Electrical Equipment",
-        "holding_value_cr": 49.85,
+        "holding_value_cr": 36.63,
         "ofs_cash_cr": 1.63
       }
     ],
-    "est_wealth_cr": 51.48,
+    "est_wealth_cr": 38.26,
     "ofs_cash_cr": 1.63,
-    "holding_value_cr": 49.85,
+    "holding_value_cr": 36.63,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -20202,13 +20229,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-08-12",
         "sector": "Other Electrical Equipment",
-        "holding_value_cr": 49.85,
+        "holding_value_cr": 36.63,
         "ofs_cash_cr": 1.63
       }
     ],
-    "est_wealth_cr": 51.48,
+    "est_wealth_cr": 38.26,
     "ofs_cash_cr": 1.63,
-    "holding_value_cr": 49.85,
+    "holding_value_cr": 36.63,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -20217,6 +20244,114 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2026-08-12",
+    "qualifies": false
+  },
+  {
+    "person": "Ragesh Deepak Bhatia",
+    "companies": [
+      {
+        "company": "Rexpro Enterprises Ltd.",
+        "ticker": "REXPRO",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-29",
+        "sector": "Furniture, Home Furnishing",
+        "holding_value_cr": 27.21,
+        "ofs_cash_cr": 1.63
+      }
+    ],
+    "est_wealth_cr": 28.84,
+    "ofs_cash_cr": 1.63,
+    "holding_value_cr": 27.21,
+    "city": "Waliv Village",
+    "state": "Maharashtra",
+    "sectors": [
+      "Furniture, Home Furnishing"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-29",
+    "qualifies": false
+  },
+  {
+    "person": "Premal Niranjan Shah",
+    "companies": [
+      {
+        "company": "Rexpro Enterprises Ltd.",
+        "ticker": "REXPRO",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-29",
+        "sector": "Furniture, Home Furnishing",
+        "holding_value_cr": 27.21,
+        "ofs_cash_cr": 1.63
+      }
+    ],
+    "est_wealth_cr": 28.84,
+    "ofs_cash_cr": 1.63,
+    "holding_value_cr": 27.21,
+    "city": "Waliv Village",
+    "state": "Maharashtra",
+    "sectors": [
+      "Furniture, Home Furnishing"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-29",
+    "qualifies": false
+  },
+  {
+    "person": "Ravishankar Sriramamurthi Malla",
+    "companies": [
+      {
+        "company": "Rexpro Enterprises Ltd.",
+        "ticker": "REXPRO",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-29",
+        "sector": "Furniture, Home Furnishing",
+        "holding_value_cr": 27.21,
+        "ofs_cash_cr": 1.63
+      }
+    ],
+    "est_wealth_cr": 28.84,
+    "ofs_cash_cr": 1.63,
+    "holding_value_cr": 27.21,
+    "city": "Waliv Village",
+    "state": "Maharashtra",
+    "sectors": [
+      "Furniture, Home Furnishing"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-29",
+    "qualifies": false
+  },
+  {
+    "person": "Minesh Anilbhai Chovatia",
+    "companies": [
+      {
+        "company": "Rexpro Enterprises Ltd.",
+        "ticker": "REXPRO",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-29",
+        "sector": "Furniture, Home Furnishing",
+        "holding_value_cr": 27.21,
+        "ofs_cash_cr": 1.63
+      }
+    ],
+    "est_wealth_cr": 28.84,
+    "ofs_cash_cr": 1.63,
+    "holding_value_cr": 27.21,
+    "city": "Waliv Village",
+    "state": "Maharashtra",
+    "sectors": [
+      "Furniture, Home Furnishing"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-29",
     "qualifies": false
   },
   {
@@ -20256,13 +20391,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-11-06",
         "sector": "Industrial Products",
-        "holding_value_cr": 24.66,
+        "holding_value_cr": 24.12,
         "ofs_cash_cr": 1.45
       }
     ],
-    "est_wealth_cr": 26.11,
+    "est_wealth_cr": 25.57,
     "ofs_cash_cr": 1.45,
-    "holding_value_cr": 24.66,
+    "holding_value_cr": 24.12,
     "city": null,
     "state": "New Delhi",
     "sectors": [
@@ -20301,30 +20436,30 @@
     "qualifies": true
   },
   {
-    "person": "Gopiben Kalpesh Goti",
+    "person": "Manjul Kumar Kejriwal",
     "companies": [
       {
-        "company": "Greenleaf Envirotech Ltd.",
-        "ticker": "GREENLEAF",
+        "company": "Highness Microelectronics Ltd.",
+        "ticker": "HIGHNESS",
         "role": "Promoter",
-        "exchange": "NSE SME",
-        "listing_date": "2025-10-09",
-        "sector": "Waste Management",
-        "holding_value_cr": 23.94,
-        "ofs_cash_cr": 1.36
+        "exchange": "BSE SME",
+        "listing_date": "2026-04-02",
+        "sector": "Industrial Products",
+        "holding_value_cr": 63.8,
+        "ofs_cash_cr": 1.37
       }
     ],
-    "est_wealth_cr": 25.3,
-    "ofs_cash_cr": 1.36,
-    "holding_value_cr": 23.94,
-    "city": "Kankavati Complex",
-    "state": "Gujarat",
+    "est_wealth_cr": 65.17,
+    "ofs_cash_cr": 1.37,
+    "holding_value_cr": 63.8,
+    "city": "Saki Vihar",
+    "state": "Maharashtra",
     "sectors": [
-      "Waste Management"
+      "Industrial Products"
     ],
     "max_pledge_pct": null,
     "confidence": "LOW",
-    "latest_listing_date": "2025-10-09",
+    "latest_listing_date": "2026-04-02",
     "qualifies": false
   },
   {
@@ -20337,13 +20472,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 1.33
       }
     ],
-    "est_wealth_cr": 26.15,
+    "est_wealth_cr": 60.71,
     "ofs_cash_cr": 1.33,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -20391,13 +20526,13 @@
         "exchange": "NSE",
         "listing_date": "2025-12-10",
         "sector": "Aerospace & Defense",
-        "holding_value_cr": 2456.98,
+        "holding_value_cr": 4340.65,
         "ofs_cash_cr": 1.24
       }
     ],
-    "est_wealth_cr": 2458.22,
+    "est_wealth_cr": 4341.89,
     "ofs_cash_cr": 1.24,
-    "holding_value_cr": 2456.98,
+    "holding_value_cr": 4340.65,
     "city": null,
     "state": "Karnataka",
     "sectors": [
@@ -20418,13 +20553,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 1.2
       }
     ],
-    "est_wealth_cr": 26.02,
+    "est_wealth_cr": 60.58,
     "ofs_cash_cr": 1.2,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -20445,13 +20580,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-01-20",
         "sector": "Heavy Electrical Equipment",
-        "holding_value_cr": 24.6,
+        "holding_value_cr": 55.05,
         "ofs_cash_cr": 1.19
       }
     ],
-    "est_wealth_cr": 25.79,
+    "est_wealth_cr": 56.24,
     "ofs_cash_cr": 1.19,
-    "holding_value_cr": 24.6,
+    "holding_value_cr": 55.05,
     "city": "Peenya Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -20472,13 +20607,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-01-20",
         "sector": "Heavy Electrical Equipment",
-        "holding_value_cr": 24.6,
+        "holding_value_cr": 55.05,
         "ofs_cash_cr": 1.19
       }
     ],
-    "est_wealth_cr": 25.79,
+    "est_wealth_cr": 56.24,
     "ofs_cash_cr": 1.19,
-    "holding_value_cr": 24.6,
+    "holding_value_cr": 55.05,
     "city": "Peenya Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -20499,13 +20634,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-01-20",
         "sector": "Heavy Electrical Equipment",
-        "holding_value_cr": 24.6,
+        "holding_value_cr": 55.05,
         "ofs_cash_cr": 1.19
       }
     ],
-    "est_wealth_cr": 25.79,
+    "est_wealth_cr": 56.24,
     "ofs_cash_cr": 1.19,
-    "holding_value_cr": 24.6,
+    "holding_value_cr": 55.05,
     "city": "Peenya Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -20514,6 +20649,33 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2026-01-20",
+    "qualifies": false
+  },
+  {
+    "person": "Subramanian Krishnaprakash",
+    "companies": [
+      {
+        "company": "EMA Partners India Ltd.",
+        "ticker": "EMAIN",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-24",
+        "sector": "Diversified Commercial Services",
+        "holding_value_cr": 60.79,
+        "ofs_cash_cr": 1.18
+      }
+    ],
+    "est_wealth_cr": 61.97,
+    "ofs_cash_cr": 1.18,
+    "holding_value_cr": 60.79,
+    "city": "Western Express Highway",
+    "state": "Maharashtra",
+    "sectors": [
+      "Diversified Commercial Services"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-24",
     "qualifies": false
   },
   {
@@ -20526,13 +20688,13 @@
         "exchange": "NSE SME",
         "listing_date": "2026-01-20",
         "sector": "Heavy Electrical Equipment",
-        "holding_value_cr": 24.6,
+        "holding_value_cr": 55.05,
         "ofs_cash_cr": 1.11
       }
     ],
-    "est_wealth_cr": 25.71,
+    "est_wealth_cr": 56.16,
     "ofs_cash_cr": 1.11,
-    "holding_value_cr": 24.6,
+    "holding_value_cr": 55.05,
     "city": "Peenya Industrial Area",
     "state": "Karnataka",
     "sectors": [
@@ -20607,13 +20769,13 @@
         "exchange": "NSE",
         "listing_date": "2024-07-10",
         "sector": "Pharmaceuticals",
-        "holding_value_cr": 1238.21,
+        "holding_value_cr": 2841.81,
         "ofs_cash_cr": 1.01
       }
     ],
-    "est_wealth_cr": 1239.22,
+    "est_wealth_cr": 2842.82,
     "ofs_cash_cr": 1.01,
-    "holding_value_cr": 1238.21,
+    "holding_value_cr": 2841.81,
     "city": "IT-BT Park",
     "state": "Maharashtra",
     "sectors": [
@@ -20634,13 +20796,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-09-28",
         "sector": "Industrial Products",
-        "holding_value_cr": 30.33,
+        "holding_value_cr": 30.86,
         "ofs_cash_cr": 1.01
       }
     ],
-    "est_wealth_cr": 31.34,
+    "est_wealth_cr": 31.87,
     "ofs_cash_cr": 1.01,
-    "holding_value_cr": 30.33,
+    "holding_value_cr": 30.86,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -20661,13 +20823,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-09-28",
         "sector": "Industrial Products",
-        "holding_value_cr": 30.33,
+        "holding_value_cr": 30.86,
         "ofs_cash_cr": 1.01
       }
     ],
-    "est_wealth_cr": 31.34,
+    "est_wealth_cr": 31.87,
     "ofs_cash_cr": 1.01,
-    "holding_value_cr": 30.33,
+    "holding_value_cr": 30.86,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -20688,13 +20850,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-09-28",
         "sector": "Industrial Products",
-        "holding_value_cr": 30.33,
+        "holding_value_cr": 30.86,
         "ofs_cash_cr": 1.01
       }
     ],
-    "est_wealth_cr": 31.34,
+    "est_wealth_cr": 31.87,
     "ofs_cash_cr": 1.01,
-    "holding_value_cr": 30.33,
+    "holding_value_cr": 30.86,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -20715,13 +20877,13 @@
         "exchange": "BSE SME",
         "listing_date": "2026-09-28",
         "sector": "Industrial Products",
-        "holding_value_cr": 30.33,
+        "holding_value_cr": 30.86,
         "ofs_cash_cr": 1.01
       }
     ],
-    "est_wealth_cr": 31.34,
+    "est_wealth_cr": 31.87,
     "ofs_cash_cr": 1.01,
-    "holding_value_cr": 30.33,
+    "holding_value_cr": 30.86,
     "city": null,
     "state": "Gujarat",
     "sectors": [
@@ -20742,13 +20904,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 0.98
       }
     ],
-    "est_wealth_cr": 25.8,
+    "est_wealth_cr": 60.36,
     "ofs_cash_cr": 0.98,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -20757,6 +20919,33 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2025-09-09",
+    "qualifies": false
+  },
+  {
+    "person": "Pratapbhai Devjibhai Siyania",
+    "companies": [
+      {
+        "company": "Devson Catalyst Ltd.",
+        "ticker": "DEVSON",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2026-07-16",
+        "sector": "Specialty Chemicals",
+        "holding_value_cr": 50.87,
+        "ofs_cash_cr": 0.98
+      }
+    ],
+    "est_wealth_cr": 51.85,
+    "ofs_cash_cr": 0.98,
+    "holding_value_cr": 50.87,
+    "city": "Ambawadi",
+    "state": "Gujarat",
+    "sectors": [
+      "Specialty Chemicals"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2026-07-16",
     "qualifies": false
   },
   {
@@ -20796,13 +20985,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 0.96
       }
     ],
-    "est_wealth_cr": 25.78,
+    "est_wealth_cr": 60.34,
     "ofs_cash_cr": 0.96,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -20823,13 +21012,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 0.93
       }
     ],
-    "est_wealth_cr": 25.75,
+    "est_wealth_cr": 60.31,
     "ofs_cash_cr": 0.93,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -20838,6 +21027,33 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2025-09-09",
+    "qualifies": false
+  },
+  {
+    "person": "Shekhar Ganapathy",
+    "companies": [
+      {
+        "company": "EMA Partners India Ltd.",
+        "ticker": "EMAIN",
+        "role": "Promoter",
+        "exchange": "NSE SME",
+        "listing_date": "2025-01-24",
+        "sector": "Diversified Commercial Services",
+        "holding_value_cr": 60.79,
+        "ofs_cash_cr": 0.92
+      }
+    ],
+    "est_wealth_cr": 61.71,
+    "ofs_cash_cr": 0.92,
+    "holding_value_cr": 60.79,
+    "city": "Western Express Highway",
+    "state": "Maharashtra",
+    "sectors": [
+      "Diversified Commercial Services"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2025-01-24",
     "qualifies": false
   },
   {
@@ -20904,13 +21120,13 @@
         "exchange": "NSE",
         "listing_date": "2025-07-30",
         "sector": "Computers Hardware & Equipments",
-        "holding_value_cr": 1063.4,
+        "holding_value_cr": 1985.18,
         "ofs_cash_cr": 0.83
       }
     ],
-    "est_wealth_cr": 1064.23,
+    "est_wealth_cr": 1986.01,
     "ofs_cash_cr": 0.83,
-    "holding_value_cr": 1063.4,
+    "holding_value_cr": 1985.18,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -20931,13 +21147,13 @@
         "exchange": "NSE",
         "listing_date": "2025-07-30",
         "sector": "Computers Hardware & Equipments",
-        "holding_value_cr": 1063.4,
+        "holding_value_cr": 1985.18,
         "ofs_cash_cr": 0.83
       }
     ],
-    "est_wealth_cr": 1064.23,
+    "est_wealth_cr": 1986.01,
     "ofs_cash_cr": 0.83,
-    "holding_value_cr": 1063.4,
+    "holding_value_cr": 1985.18,
     "city": null,
     "state": "Maharashtra",
     "sectors": [
@@ -20958,13 +21174,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-02-17",
         "sector": "Healthcare Service Provider",
-        "holding_value_cr": 47.82,
+        "holding_value_cr": 70.45,
         "ofs_cash_cr": 0.8
       }
     ],
-    "est_wealth_cr": 48.62,
+    "est_wealth_cr": 71.25,
     "ofs_cash_cr": 0.8,
-    "holding_value_cr": 47.82,
+    "holding_value_cr": 70.45,
     "city": "Jankipuram",
     "state": "Uttar Pradesh",
     "sectors": [
@@ -20985,13 +21201,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-02-17",
         "sector": "Healthcare Service Provider",
-        "holding_value_cr": 47.82,
+        "holding_value_cr": 70.45,
         "ofs_cash_cr": 0.8
       }
     ],
-    "est_wealth_cr": 48.62,
+    "est_wealth_cr": 71.25,
     "ofs_cash_cr": 0.8,
-    "holding_value_cr": 47.82,
+    "holding_value_cr": 70.45,
     "city": "Jankipuram",
     "state": "Uttar Pradesh",
     "sectors": [
@@ -21012,13 +21228,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-02-17",
         "sector": "Healthcare Service Provider",
-        "holding_value_cr": 47.82,
+        "holding_value_cr": 70.45,
         "ofs_cash_cr": 0.8
       }
     ],
-    "est_wealth_cr": 48.62,
+    "est_wealth_cr": 71.25,
     "ofs_cash_cr": 0.8,
-    "holding_value_cr": 47.82,
+    "holding_value_cr": 70.45,
     "city": "Jankipuram",
     "state": "Uttar Pradesh",
     "sectors": [
@@ -21039,13 +21255,13 @@
         "exchange": "NSE SME",
         "listing_date": "2025-02-17",
         "sector": "Healthcare Service Provider",
-        "holding_value_cr": 47.82,
+        "holding_value_cr": 70.45,
         "ofs_cash_cr": 0.8
       }
     ],
-    "est_wealth_cr": 48.62,
+    "est_wealth_cr": 71.25,
     "ofs_cash_cr": 0.8,
-    "holding_value_cr": 47.82,
+    "holding_value_cr": 70.45,
     "city": "Jankipuram",
     "state": "Uttar Pradesh",
     "sectors": [
@@ -21054,6 +21270,33 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2025-02-17",
+    "qualifies": false
+  },
+  {
+    "person": "Prahladbhai Devjibhai Shiyaniya",
+    "companies": [
+      {
+        "company": "Devson Catalyst Ltd.",
+        "ticker": "DEVSON",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2026-07-16",
+        "sector": "Specialty Chemicals",
+        "holding_value_cr": 50.87,
+        "ofs_cash_cr": 0.76
+      }
+    ],
+    "est_wealth_cr": 51.63,
+    "ofs_cash_cr": 0.76,
+    "holding_value_cr": 50.87,
+    "city": "Ambawadi",
+    "state": "Gujarat",
+    "sectors": [
+      "Specialty Chemicals"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2026-07-16",
     "qualifies": false
   },
   {
@@ -21066,13 +21309,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 0.65
       }
     ],
-    "est_wealth_cr": 25.47,
+    "est_wealth_cr": 60.03,
     "ofs_cash_cr": 0.65,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -21093,13 +21336,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 0.58
       }
     ],
-    "est_wealth_cr": 25.4,
+    "est_wealth_cr": 59.96,
     "ofs_cash_cr": 0.58,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -21108,33 +21351,6 @@
     "max_pledge_pct": null,
     "confidence": "LOW",
     "latest_listing_date": "2025-09-09",
-    "qualifies": false
-  },
-  {
-    "person": "Shashikala",
-    "companies": [
-      {
-        "company": "Amwill Health Care Ltd.",
-        "ticker": "AMWILL",
-        "role": "Promoter",
-        "exchange": "BSE SME",
-        "listing_date": "2025-02-12",
-        "sector": "Pharmaceuticals",
-        "holding_value_cr": 39.22,
-        "ofs_cash_cr": 0.55
-      }
-    ],
-    "est_wealth_cr": 39.77,
-    "ofs_cash_cr": 0.55,
-    "holding_value_cr": 39.22,
-    "city": null,
-    "state": "Karnataka",
-    "sectors": [
-      "Pharmaceuticals"
-    ],
-    "max_pledge_pct": null,
-    "confidence": "LOW",
-    "latest_listing_date": "2025-02-12",
     "qualifies": false
   },
   {
@@ -21192,30 +21408,84 @@
     "qualifies": true
   },
   {
-    "person": "Bhavya Gandhi",
+    "person": "Shiyania Gitaben P",
     "companies": [
       {
-        "company": "Amwill Health Care Ltd.",
-        "ticker": "AMWILL",
+        "company": "Devson Catalyst Ltd.",
+        "ticker": "DEVSON",
         "role": "Promoter",
         "exchange": "BSE SME",
-        "listing_date": "2025-02-12",
-        "sector": "Pharmaceuticals",
-        "holding_value_cr": 39.22,
-        "ofs_cash_cr": 0.45
+        "listing_date": "2026-07-16",
+        "sector": "Specialty Chemicals",
+        "holding_value_cr": 50.87,
+        "ofs_cash_cr": 0.5
       }
     ],
-    "est_wealth_cr": 39.67,
-    "ofs_cash_cr": 0.45,
-    "holding_value_cr": 39.22,
-    "city": null,
-    "state": "Karnataka",
+    "est_wealth_cr": 51.37,
+    "ofs_cash_cr": 0.5,
+    "holding_value_cr": 50.87,
+    "city": "Ambawadi",
+    "state": "Gujarat",
     "sectors": [
-      "Pharmaceuticals"
+      "Specialty Chemicals"
     ],
     "max_pledge_pct": null,
     "confidence": "LOW",
-    "latest_listing_date": "2025-02-12",
+    "latest_listing_date": "2026-07-16",
+    "qualifies": false
+  },
+  {
+    "person": "Patel Savan Prahladbhai",
+    "companies": [
+      {
+        "company": "Devson Catalyst Ltd.",
+        "ticker": "DEVSON",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2026-07-16",
+        "sector": "Specialty Chemicals",
+        "holding_value_cr": 50.87,
+        "ofs_cash_cr": 0.48
+      }
+    ],
+    "est_wealth_cr": 51.35,
+    "ofs_cash_cr": 0.48,
+    "holding_value_cr": 50.87,
+    "city": "Ambawadi",
+    "state": "Gujarat",
+    "sectors": [
+      "Specialty Chemicals"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2026-07-16",
+    "qualifies": false
+  },
+  {
+    "person": "Gaurav Manjul Kejriwal",
+    "companies": [
+      {
+        "company": "Highness Microelectronics Ltd.",
+        "ticker": "HIGHNESS",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2026-04-02",
+        "sector": "Industrial Products",
+        "holding_value_cr": 63.8,
+        "ofs_cash_cr": 0.46
+      }
+    ],
+    "est_wealth_cr": 64.26,
+    "ofs_cash_cr": 0.46,
+    "holding_value_cr": 63.8,
+    "city": "Saki Vihar",
+    "state": "Maharashtra",
+    "sectors": [
+      "Industrial Products"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2026-04-02",
     "qualifies": false
   },
   {
@@ -21282,13 +21552,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-09-09",
         "sector": "Civil Construction",
-        "holding_value_cr": 24.82,
+        "holding_value_cr": 59.38,
         "ofs_cash_cr": 0.27
       }
     ],
-    "est_wealth_cr": 25.09,
+    "est_wealth_cr": 59.65,
     "ofs_cash_cr": 0.27,
-    "holding_value_cr": 24.82,
+    "holding_value_cr": 59.38,
     "city": "Gom Defence",
     "state": "Rajasthan",
     "sectors": [
@@ -21336,13 +21606,13 @@
         "exchange": "NSE",
         "listing_date": "2024-08-08",
         "sector": "Civil Construction",
-        "holding_value_cr": 1146.45,
+        "holding_value_cr": 1075.73,
         "ofs_cash_cr": 0.2
       }
     ],
-    "est_wealth_cr": 1146.65,
+    "est_wealth_cr": 1075.93,
     "ofs_cash_cr": 0.2,
-    "holding_value_cr": 1146.45,
+    "holding_value_cr": 1075.73,
     "city": null,
     "state": "Punjab",
     "sectors": [
@@ -21381,6 +21651,60 @@
     "qualifies": true
   },
   {
+    "person": "Patel Krishna Savanbhai",
+    "companies": [
+      {
+        "company": "Devson Catalyst Ltd.",
+        "ticker": "DEVSON",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2026-07-16",
+        "sector": "Specialty Chemicals",
+        "holding_value_cr": 50.87,
+        "ofs_cash_cr": 0.12
+      }
+    ],
+    "est_wealth_cr": 50.99,
+    "ofs_cash_cr": 0.12,
+    "holding_value_cr": 50.87,
+    "city": "Ambawadi",
+    "state": "Gujarat",
+    "sectors": [
+      "Specialty Chemicals"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2026-07-16",
+    "qualifies": false
+  },
+  {
+    "person": "Gayatriben Patel",
+    "companies": [
+      {
+        "company": "Devson Catalyst Ltd.",
+        "ticker": "DEVSON",
+        "role": "Promoter",
+        "exchange": "BSE SME",
+        "listing_date": "2026-07-16",
+        "sector": "Specialty Chemicals",
+        "holding_value_cr": 50.87,
+        "ofs_cash_cr": 0.12
+      }
+    ],
+    "est_wealth_cr": 50.99,
+    "ofs_cash_cr": 0.12,
+    "holding_value_cr": 50.87,
+    "city": "Ambawadi",
+    "state": "Gujarat",
+    "sectors": [
+      "Specialty Chemicals"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "LOW",
+    "latest_listing_date": "2026-07-16",
+    "qualifies": false
+  },
+  {
     "person": "Gaurav Sharma",
     "companies": [
       {
@@ -21390,13 +21714,13 @@
         "exchange": "BSE SME",
         "listing_date": "2025-07-03",
         "sector": "Computers - Software & Consulting",
-        "holding_value_cr": 53.18,
+        "holding_value_cr": 116.39,
         "ofs_cash_cr": 0.08
       }
     ],
-    "est_wealth_cr": 53.26,
+    "est_wealth_cr": 116.47,
     "ofs_cash_cr": 0.08,
-    "holding_value_cr": 53.18,
+    "holding_value_cr": 116.39,
     "city": "Jhilmil Industrial Area",
     "state": "New Delhi",
     "sectors": [
@@ -21406,6 +21730,33 @@
     "confidence": "HIGH",
     "latest_listing_date": "2025-07-03",
     "qualifies": false
+  },
+  {
+    "person": "Radhika Gupta",
+    "companies": [
+      {
+        "company": "Matangi Rubber Ltd.",
+        "ticker": null,
+        "role": "Promoter",
+        "exchange": "NSE",
+        "listing_date": "2026-12-03",
+        "sector": "Tyres & Rubber Products",
+        "holding_value_cr": 295.38,
+        "ofs_cash_cr": 0.04
+      }
+    ],
+    "est_wealth_cr": 295.42,
+    "ofs_cash_cr": 0.04,
+    "holding_value_cr": 295.38,
+    "city": "Southern Park",
+    "state": "New Delhi",
+    "sectors": [
+      "Tyres & Rubber Products"
+    ],
+    "max_pledge_pct": null,
+    "confidence": "HIGH",
+    "latest_listing_date": "2026-12-03",
+    "qualifies": true
   },
   {
     "person": "Jayanti Commercial Ltd.",
